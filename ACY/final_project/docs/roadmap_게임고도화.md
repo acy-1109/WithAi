@@ -16,9 +16,9 @@
   - ~~화면 흔들림(Screen Shake)~~ *(제외 — 사용자 결정)*
   - ~~히트 플래시 / 히트스톱~~ *(제외 — 사용자 결정)*
 - **관련 파일**
-  - 수정/추가: `src/views/AudioView.lua`(구현 완료), `src/views/GameView.lua`, `src/scenes/PlayScene.lua`, `src/main.lua`
+  - 수정/추가: `src/views/AudioView.lua`(구현 완료), `src/views/AudioRecipes.lua`(레시피 데이터 분리 완료), `src/views/GameView.lua`, `src/scenes/PlayScene.lua`, `src/scenes/TitleScene.lua`, `src/main.lua`
   - 읽기 전용: `src/models/GameModel.lua`(발행 이벤트 목록 확인)
-  - 테스트: `tests/audio_view_test.lua`
+  - 테스트: `tests/audio_view_test.lua`, `tests/test_audio_bgm.lua`
 - **검증 포인트**
   - [x] `layer_check.lua` 통과 (Model에 `love.audio` 침투 없음, 0건 위반)
   - [x] 헤드리스 목 기반 이벤트→SFX 매핑·레이저 전이·디바운스 테스트 통과 (`tests/audio_view_test.lua` 5/5 통과)
@@ -46,7 +46,7 @@
 
 - **핵심 내용**
   - [x] **에너지 실드(`shield`)**: 1회 피격 무효화 + `1.5초` 무적 + 반경 `120px` 주변 적 탄환 정리 (`PlayerModel`, `GameModel`, `ItemView`, `PlayerView`).
-  - [x] **EMP / 스마트 폭탄(`bomb`)**: 기본 `1개` 지급(최대 `3개`), `Q` 키 상승 에지 발동으로 화면 내 적 탄환 전량 소거 + 전체 적/보스 광역 피해(`5`), 좌측 HUD(`EMP %d/%d [Q]`) 및 `EffectsView` 이중 충격파 링 연출(`0.45초`, 최대 반경 `750px`).
+  - [x] **EMP / 스마트 폭탄(`bomb`)**: 기본 `1개` 지급(최대 `3개`), `Q` 키 상승 에지 발동으로 화면 내 적 탄환 전량 소거 + 전체 적/보스/소행성 광역 피해(`self.empDamage`, 기체별 `5` 또는 `8`), 좌측 HUD(`EMP %d/%d [Q]`) 및 `EffectsView` 이중 충격파 링 연출(`0.45초`, 최대 반경 `750px`).
   - [ ] *(선택)* **짧은 대시/회피기**: 짧은 쿨다운의 무적 회피 이동으로 `Weaver` 레이저/보스 패턴 능동 돌파.
 - **관련 파일**
   - 수정: `src/models/ItemModel.lua`, `src/models/GameModel.lua`, `src/models/PlayerModel.lua`, `src/models/BossPhase.lua`, `src/views/ItemView.lua`, `src/views/PlayerView.lua`, `src/views/HudView.lua`, `src/views/EffectsView.lua`, `src/views/GameView.lua`, `src/controllers/InputController.lua`
@@ -93,9 +93,9 @@
 ## 향후 추가 가능한 게임적 요소 추천 (신규 아이디어)
 기존 로드맵의 나머지 미구현 항목(화면 흔들림·히트스톱·콤보/그레이즈·5단계)을 진행하지 않는 대신, 다음 세션에서 선택할 수 있는 새로운 게임플레이 확장 후보입니다.
 
-1. **칩튠 BGM & 보스전 음악 전환**: `AudioView`를 확장해 일반 웨이브와 보스전(또는 광폭화) 시 분위기가 전환되는 프로시저럴 루프 BGM 추가.
+1. ~~**칩튠 BGM & 보스전 음악 전환**~~ *(완료 — `AudioRecipes.lua`, `AudioView.lua`, `TitleScene.lua`, `PlayScene.lua`에서 타이틀/웨이브/보스전 루프 BGM 전환 및 SFX 가독성을 위한 `0.11~0.14` 볼륨 대역 적용)*
 2. ~~**플레이어 기체 선택 (2~3종)**~~ *(완료 — `ShipCatalog`, `DifficultyScene`, `PlayerView` 기체별 색상·스탯 분기)*
 3. **특수 무기 / 차지 샷**: 일정 시간 발사 키를 유지하거나 게이지를 모아 적 열을 관통하는 빔·강력 단발 포격을 쏘는 능동 공격 수단.
-4. **전장 환경 기믹 (소행성 / 보너스 캡슐)**: 특정 웨이브에 파괴 가능한 운석 장애물이나 제한 시간 내 격추 시 보상을 주는 보너스 타깃 배치.
+4. ~~**전장 환경 기믹 (소행성 / 보너스 캡슐)**~~ *(완료 — `AsteroidModel`, `AsteroidView`, `GameModel`에서 파괴 가능한 운석 장애물 및 보너스 캡슐·EMP 동일 피해 적용)*
 5. ~~**웨이브 진입 및 편대 하강 연출**~~ *(완료 — 상단 수직 시차 진입 및 경계 접촉 시 0.30초 부드러운 하강)*
 
