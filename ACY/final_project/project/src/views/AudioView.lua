@@ -315,6 +315,86 @@ local function buildPool(audio, sound, recipe)
   }
 end
 
+local BGM_FADE_OUT_TIME = 0.25
+local BGM_FADE_IN_TIME = 0.30
+
+--- 칩튠 BGM 트랙 정의 (MIDI 노트 번호, 0 은 쉼표)
+local BGM_TRACKS = {
+  title = {
+    bpm = 120,
+    stepBeats = 0.5,
+    volume = 0.18,
+    melodyWave = "square",
+    bassWave = "triangle",
+    melody = { 60, 64, 67, 72, 71, 67, 64, 67, 65, 69, 72, 76, 74, 71, 67, 64 },
+    bass   = { 48,  0, 48,  0, 43,  0, 43,  0, 41,  0, 41,  0, 43,  0, 43,  0 },
+  },
+  stage = {
+    bpm = 140,
+    stepBeats = 0.5,
+    volume = 0.20,
+    melodyWave = "square",
+    bassWave = "triangle",
+    melody = { 64, 67, 71, 67, 69, 72, 76, 72, 71, 67, 64, 67, 62, 66, 69, 66 },
+    bass   = { 40, 40, 52, 40, 45, 45, 57, 45, 43, 43, 55, 43, 38, 38, 50, 38 },
+  },
+  boss = {
+    bpm = 165,
+    stepBeats = 0.5,
+    volume = 0.24,
+    melodyWave = "saw",
+    bassWave = "square",
+    melody = { 57, 60, 64, 60, 65, 64, 60, 59, 57, 60, 64, 69, 68, 64, 59, 56 },
+    bass   = { 33, 33, 45, 33, 33, 33, 45, 33, 33, 33, 45, 33, 40, 40, 52, 40 },
+  },
+}
+
+local function midiToFreq(midi)
+  if not midi or midi <= 0 then
+    return 0
+  end
+  return 440 * (2 ^ ((midi - 69) / 12))
+end
+
+local function buildBgmSoundData(sound, track)
+  local stepDur = (60 / track.bpm) * track.stepBeats
+  local steps = #track.melody
+  local totalDur = stepDur * steps
+  local totalSamples = max(1, floor(totalDur * SAMPLE_RATE))
+  local data = sound.newSoundData(totalSamples, SAMPLE_RATE, BIT_DEPTH, CHANNELS)
+  local nextNoise = makeNoiseGen()
+
+  local melPhase = 0
+  local bassPhase = 0
+  local samplesPerStep = max(1, floor(stepDur * SAMPLE_RATE))
+
+  for i = 0, totalSamples - 1 do
+    local stepIdx = min(steps, floor(i / samplesPerStep) + 1)
+    local stepLocal = (i % samplesPerStep) / samplesPerStep
+    local melFreq = midiToFreq(track.melody[stepIdx])
+    local bassFreq = midiToFreq(track.bass[stepIdx])
+
+    local melSample = 0
+    if melFreq > 0 then
+      melPhase = melPhase + (melFreq / SAMPLE_RATE)
+      local env = exp(-4.5 * stepLocal)
+      melSample = sampleWave(track.melodyWave, melPhase, nextNoise) * env * 0.55
+    end
+
+    local bassSample = 0
+    if bassFreq > 0 then
+      bassPhase = bassPhase + (bassFreq / SAMPLE_RATE)
+      local env = exp(-3.0 * stepLocal)
+      bassSample = sampleWave(track.bassWave, bassPhase, nextNoise) * env * 0.45
+    end
+
+    local mixed = max(-1, min(1, melSample + bassSample))
+    data:setSample(i, mixed)
+  end
+
+  return data
+end
+
 --- @param opts table|nil  { audio=love.audio|nil, sound=love.sound|nil }
 function AudioView:init(opts)
   opts = opts or {}
@@ -322,6 +402,11 @@ function AudioView:init(opts)
   self.sound = opts.sound
   self.enabled = (self.audio ~= nil and self.sound ~= nil)
   self.banks = {}
+  self.bgmSources = {}
+  self.bgmVolumes = {}
+  self.currentBgm = nil
+  self.bgmFade = nil
+  self.wasBossAlive = false
   self.cooldowns = {}
   self.weaverStates = setmetatable({}, { __mode = "k" })
   self.bossState = nil
@@ -332,6 +417,126 @@ function AudioView:init(opts)
 
   for key, recipe in pairs(RECIPES) do
     self.banks[key] = buildPool(self.audio, self.sound, recipe)
+  end
+
+  for name, track in pairs(BGM_TRACKS) do
+    local data = buildBgmSoundData(self.sound, track)
+    local src = self.audio.newSource(data, "static")
+    if src.setLooping then
+      src:setLooping(true)
+    end
+    if src.setVolume then
+      src:setVolume(0)
+    end
+    self.bgmSources[name] = src
+    self.bgmVolumes[name] = track.volume or 0.2
+  end
+end
+
+function AudioView:getCurrentBgm()
+  return self.currentBgm
+end
+
+function AudioView:_startBgmTrack(trackName)
+  local src = self.bgmSources[trackName]
+  if not src then
+    return false
+  end
+  if src.setVolume then
+    src:setVolume(0)
+  end
+  src:play()
+  self.currentBgm = trackName
+  self.bgmFade = {
+    state = "in",
+    timer = 0,
+    duration = BGM_FADE_IN_TIME,
+    nextTrack = nil,
+  }
+  return true
+end
+
+--- 지정한 BGM 트랙을 짧은 페이드 인/아웃으로 재생한다.
+function AudioView:playBgm(trackName)
+  if not self.enabled or not self.bgmSources[trackName] then
+    return false
+  end
+  if self.currentBgm == trackName and (not self.bgmFade or self.bgmFade.state ~= "out") then
+    return false
+  end
+
+  if not self.currentBgm then
+    return self:_startBgmTrack(trackName)
+  end
+
+  self.bgmFade = {
+    state = "out",
+    timer = 0,
+    duration = BGM_FADE_OUT_TIME,
+    nextTrack = trackName,
+  }
+  return true
+end
+
+function AudioView:stopBgm()
+  if not self.enabled then
+    return
+  end
+  if self.currentBgm then
+    local src = self.bgmSources[self.currentBgm]
+    if src and src.stop then
+      src:stop()
+    end
+  end
+  self.currentBgm = nil
+  self.bgmFade = nil
+end
+
+function AudioView:_updateBgm(dt, game)
+  if game and self.currentBgm then
+    local bossAlive = (game.boss ~= nil and game.boss.alive == true)
+    if bossAlive and not self.wasBossAlive then
+      self:playBgm("boss")
+    elseif not bossAlive and self.wasBossAlive then
+      self:playBgm("stage")
+    end
+    self.wasBossAlive = bossAlive
+  elseif game then
+    self.wasBossAlive = (game.boss ~= nil and game.boss.alive == true)
+  end
+
+  local fade = self.bgmFade
+  if not fade or not self.currentBgm then
+    return
+  end
+
+  fade.timer = fade.timer + dt
+  local ratio = min(1, fade.timer / max(0.001, fade.duration))
+  local src = self.bgmSources[self.currentBgm]
+  local targetVol = self.bgmVolumes[self.currentBgm] or 0.2
+
+  if fade.state == "out" then
+    if src and src.setVolume then
+      src:setVolume(targetVol * (1 - ratio))
+    end
+    if ratio >= 1 then
+      if src and src.stop then
+        src:stop()
+      end
+      local nextTrack = fade.nextTrack
+      self.currentBgm = nil
+      self.bgmFade = nil
+      if nextTrack then
+        self:_startBgmTrack(nextTrack)
+      end
+    end
+  elseif fade.state == "in" then
+    if src and src.setVolume then
+      src:setVolume(targetVol * ratio)
+    end
+    if ratio >= 1 then
+      self.bgmFade = nil
+    end
   end
 end
 
@@ -416,6 +621,7 @@ function AudioView:update(dt, game)
   if game then
     self:_checkLaserStates(game)
   end
+  self:_updateBgm(dt, game)
 end
 
 return AudioView
