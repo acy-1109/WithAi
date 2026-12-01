@@ -4,6 +4,7 @@
 
 local class = require("class")
 local TitleView = require("TitleView")
+local AudioView = require("AudioView")
 
 local TitleScene = class()
 
@@ -43,6 +44,20 @@ local ACTIONS = {
 function TitleScene:init(ctx)
   self.ctx = ctx
   self.hoveredId = nil
+  self.audio = AudioView({ audio = ctx.audio, sound = ctx.sound })
+  self.audio:playBgm("title")
+end
+
+function TitleScene:update(dt)
+  if self.audio then
+    self.audio:update(dt, nil)
+  end
+end
+
+function TitleScene:exit()
+  if self.audio then
+    self.audio:stopBgm()
+  end
 end
 
 function TitleScene:mousemoved(x, y)

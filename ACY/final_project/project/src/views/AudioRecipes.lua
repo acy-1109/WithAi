@@ -1,0 +1,231 @@
+-- AudioRecipes.lua
+-- AudioView 가 사용하는 SFX 레시피, 이벤트 매핑, 칩튠 BGM 트랙 순수 데이터 정의.
+
+local AudioRecipes = {}
+
+--- 사운드 레시피 테이블
+--- notes: { { dur, f0, f1, wave, decay }, ... } 형태 또는 단일 { duration, f0, f1, wave, decay }
+AudioRecipes.RECIPES = {
+  fire = {
+    duration = 0.075,
+    f0 = 920,
+    f1 = 280,
+    wave = "square",
+    decay = 28,
+    volume = 0.22,
+    cooldown = 0.04,
+    voices = 4,
+  },
+  missile = {
+    duration = 0.16,
+    f0 = 260,
+    f1 = 760,
+    wave = "saw",
+    decay = 12,
+    volume = 0.28,
+    cooldown = 0.06,
+    voices = 3,
+  },
+  explosion = {
+    duration = 0.20,
+    f0 = 180,
+    f1 = 45,
+    wave = "noise",
+    decay = 14,
+    volume = 0.32,
+    cooldown = 0.045,
+    voices = 4,
+  },
+  player_hit = {
+    duration = 0.28,
+    f0 = 220,
+    f1 = 55,
+    wave = "saw",
+    decay = 9,
+    volume = 0.42,
+    cooldown = 0.12,
+    voices = 2,
+  },
+  shield_broken = {
+    duration = 0.24,
+    f0 = 1100,
+    f1 = 220,
+    wave = "triangle",
+    decay = 10,
+    volume = 0.36,
+    cooldown = 0.10,
+    voices = 2,
+  },
+  emp = {
+    duration = 0.42,
+    f0 = 520,
+    f1 = 48,
+    wave = "saw",
+    decay = 6.5,
+    volume = 0.45,
+    cooldown = 0.15,
+    voices = 2,
+  },
+  item = {
+    notes = {
+      { dur = 0.06, f0 = 523.25, f1 = 523.25, wave = "square", decay = 8 },
+      { dur = 0.10, f0 = 783.99, f1 = 880.0, wave = "square", decay = 10 },
+    },
+    volume = 0.30,
+    cooldown = 0.05,
+    voices = 3,
+  },
+  boss_warning = {
+    notes = {
+      { dur = 0.14, f0 = 440, f1 = 330, wave = "square", decay = 5 },
+      { dur = 0.14, f0 = 440, f1 = 330, wave = "square", decay = 5 },
+      { dur = 0.18, f0 = 554, f1 = 277, wave = "saw", decay = 6 },
+    },
+    volume = 0.38,
+    cooldown = 0.30,
+    voices = 2,
+  },
+  boss_hit = {
+    duration = 0.06,
+    f0 = 360,
+    f1 = 140,
+    wave = "triangle",
+    decay = 32,
+    volume = 0.24,
+    cooldown = 0.05,
+    voices = 4,
+  },
+  turret_destroyed = {
+    duration = 0.26,
+    f0 = 240,
+    f1 = 50,
+    wave = "noise",
+    decay = 10,
+    volume = 0.36,
+    cooldown = 0.08,
+    voices = 2,
+  },
+  boss_enraged = {
+    notes = {
+      { dur = 0.10, f0 = 220, f1 = 440, wave = "saw", decay = 6 },
+      { dur = 0.22, f0 = 440, f1 = 660, wave = "square", decay = 6 },
+    },
+    volume = 0.40,
+    cooldown = 0.20,
+    voices = 2,
+  },
+  boss_destroyed = {
+    duration = 0.60,
+    f0 = 160,
+    f1 = 32,
+    wave = "noise",
+    decay = 4.5,
+    volume = 0.48,
+    cooldown = 0.25,
+    voices = 2,
+  },
+  laser_charge = {
+    duration = 0.24,
+    f0 = 240,
+    f1 = 880,
+    wave = "sine",
+    decay = 4,
+    volume = 0.26,
+    cooldown = 0.12,
+    voices = 2,
+  },
+  laser_fire = {
+    duration = 0.22,
+    f0 = 960,
+    f1 = 180,
+    wave = "saw",
+    decay = 11,
+    volume = 0.34,
+    cooldown = 0.10,
+    voices = 3,
+  },
+  wave_clear = {
+    notes = {
+      { dur = 0.07, f0 = 523.25, f1 = 523.25, wave = "square", decay = 8 },
+      { dur = 0.07, f0 = 659.25, f1 = 659.25, wave = "square", decay = 8 },
+      { dur = 0.14, f0 = 783.99, f1 = 1046.5, wave = "square", decay = 8 },
+    },
+    volume = 0.32,
+    cooldown = 0.20,
+    voices = 2,
+  },
+  achievement = {
+    notes = {
+      { dur = 0.06, f0 = 659.25, f1 = 659.25, wave = "triangle", decay = 8 },
+      { dur = 0.06, f0 = 783.99, f1 = 783.99, wave = "triangle", decay = 8 },
+      { dur = 0.14, f0 = 1046.5, f1 = 1046.5, wave = "triangle", decay = 9 },
+    },
+    volume = 0.30,
+    cooldown = 0.20,
+    voices = 2,
+  },
+  game_over = {
+    notes = {
+      { dur = 0.14, f0 = 392.00, f1 = 349.23, wave = "triangle", decay = 6 },
+      { dur = 0.14, f0 = 329.63, f1 = 293.66, wave = "triangle", decay = 6 },
+      { dur = 0.28, f0 = 261.63, f1 = 196.00, wave = "saw", decay = 5 },
+    },
+    volume = 0.38,
+    cooldown = 0.30,
+    voices = 2,
+  },
+}
+
+--- Model 이벤트 타입 → SFX 키 매핑
+AudioRecipes.EVENT_TO_SFX = {
+  fire = "fire",
+  missile_fired = "missile",
+  enemy_destroyed = "explosion",
+  asteroid_destroyed = "explosion",
+  player_hit = "player_hit",
+  shield_broken = "shield_broken",
+  emp_detonated = "emp",
+  item_collected = "item",
+  boss_appeared = "boss_warning",
+  boss_hit = "boss_hit",
+  boss_turret_hit = "boss_hit",
+  boss_turret_destroyed = "turret_destroyed",
+  boss_enraged = "boss_enraged",
+  boss_destroyed = "boss_destroyed",
+  formation_cleared = "wave_clear",
+  achievement_unlocked = "achievement",
+  game_over = "game_over",
+}
+
+--- 칩튠 BGM 트랙 정의 (MIDI 노트 번호, 0 은 쉼표; SFX 가독성을 위해 0.11~0.14 대역 유지)
+AudioRecipes.BGM_TRACKS = {
+  title = {
+    bpm = 120,
+    stepBeats = 0.5,
+    volume = 0.11,
+    melodyWave = "square",
+    bassWave = "triangle",
+    melody = { 60, 64, 67, 72, 71, 67, 64, 67, 65, 69, 72, 76, 74, 71, 67, 64 },
+    bass   = { 48,  0, 48,  0, 43,  0, 43,  0, 41,  0, 41,  0, 43,  0, 43,  0 },
+  },
+  stage = {
+    bpm = 140,
+    stepBeats = 0.5,
+    volume = 0.12,
+    melodyWave = "square",
+    bassWave = "triangle",
+    melody = { 64, 67, 71, 67, 69, 72, 76, 72, 71, 67, 64, 67, 62, 66, 69, 66 },
+    bass   = { 40, 40, 52, 40, 45, 45, 57, 45, 43, 43, 55, 43, 38, 38, 50, 38 },
+  },
+  boss = {
+    bpm = 165,
+    stepBeats = 0.5,
+    volume = 0.14,
+    melodyWave = "saw",
+    bassWave = "square",
+    melody = { 57, 60, 64, 60, 65, 64, 60, 59, 57, 60, 64, 69, 68, 64, 59, 56 },
+    bass   = { 33, 33, 45, 33, 33, 33, 45, 33, 33, 33, 45, 33, 40, 40, 52, 40 },
+  },
+}
+
+return AudioRecipes

@@ -18,11 +18,8 @@ local WaveParser = require("WaveParser")
 local GameModel = class()
 
 -- 규칙 상수(설정). love 와 무관한 월드 수치.
-local PLAYER_SPEED = 320
 local BULLET_SPEED = 520
 local ENEMY_BULLET_SPEED = 240
-local FIRE_COOLDOWN = 0.25
-local MIN_FIRE_COOLDOWN = 0.10
 local SPEED_UP_COOLDOWN_MUL = 0.85
 local BASE_PLAYER_DAMAGE = 1
 local TRIPLE_SHOT_DURATION = 6.0
@@ -44,7 +41,6 @@ local ITEM_DROP_CHANCE = 0.08
 local DROP_KINDS = { "life", "speed_up", "triple_shot", "shield", "bomb" }
 local SHIELD_INVINCIBLE_DURATION = 1.5
 local SHIELD_CLEAR_RADIUS = 120
-local EMP_DAMAGE = 5
 local EMP_COOLDOWN = 0.3
 local ASTEROID_SPAWN_INTERVAL = 5.5
 local ASTEROID_MAX_COUNT = 3
@@ -108,6 +104,18 @@ function GameModel:reset()
   self.fireCooldown = ship.fireCooldown
   self.tripleShotTimer = 0
   self.bombCooldown = 0
+  if not self._aiCtx then
+    self._aiCtx = {
+      rng = self.rng,
+      player = self.player,
+      width = self.width,
+      height = self.height,
+      spawnEnemyBullet = function(x, y, vx, vy, w, h, opts)
+        self.enemyBullets[#self.enemyBullets + 1] =
+          BulletModel(x, y, vx, vy, w or 4, h or 12, (opts and opts.kind) or "enemy", opts)
+      end,
+    }
+  end
   self:spawnFormation()
   self.phase = nil
   self:changePhase(FormationPhase())
@@ -213,11 +221,16 @@ local function updateBulletList(list, dt, width, height, game)
   end
 end
 
-function GameModel:update(dt, input)
-  if self.state ~= "playing" then
-    return
-  end
+function GameModel:_getAiCtx()
+  local ctx = self._aiCtx
+  ctx.rng = self.rng
+  ctx.player = self.player
+  ctx.width = self.width
+  ctx.height = self.height
+  return ctx
+end
 
+function GameModel:_updatePlayerCombat(dt, input)
   if self.tripleShotTimer > 0 then
     self.tripleShotTimer = math.max(0, self.tripleShotTimer - dt)
   end
@@ -225,7 +238,6 @@ function GameModel:update(dt, input)
   local move = input.move or 0
   local fire = input.fire or false
 
-  -- 플레이어
   self.player:move(dt, move, self.playerSpeed)
   self.player:clamp(0, self.width)
   self.player:tickCooldown(dt)
@@ -258,22 +270,10 @@ function GameModel:update(dt, input)
     self:_emit({ type = "fire" })
     self:_emit({ type = "missile_fired" })
   end
-  self:_steerMissiles()
+end
 
-  -- 플레이어 총알 이동/분열/제거
-  updateBulletList(self.bullets, dt, self.width, self.height, self)
-
-  self:_updateFormation(dt)
-  local aiCtx = {
-    rng = self.rng,
-    player = self.player,
-    width = self.width,
-    height = self.height,
-    spawnEnemyBullet = function(x, y, vx, vy, w, h, opts)
-      self.enemyBullets[#self.enemyBullets + 1] =
-        BulletModel(x, y, vx, vy, w or 4, h or 12, (opts and opts.kind) or "enemy", opts)
-    end,
-  }
+function GameModel:_updateEnemiesAI(dt)
+  local aiCtx = self:_getAiCtx()
   for _, e in ipairs(self.enemies) do
     if e.alive then
       if e.entering then
@@ -283,6 +283,21 @@ function GameModel:update(dt, input)
       end
     end
   end
+end
+
+function GameModel:update(dt, input)
+  if self.state ~= "playing" then
+    return
+  end
+
+  self:_updatePlayerCombat(dt, input)
+  self:_steerMissiles()
+
+  -- 플레이어 총알 이동/분열/제거
+  updateBulletList(self.bullets, dt, self.width, self.height, self)
+
+  self:_updateFormation(dt)
+  self:_updateEnemiesAI(dt)
   self:_updateEnemyFire(dt)
   self.phase:update(self, dt)
 
@@ -467,7 +482,7 @@ function GameModel:_detonateEmpBomb()
   for i = #self.asteroids, 1, -1 do
     local a = self.asteroids[i]
     if a.alive then
-      self:_damageAsteroid(a, math.max(a.hp, self.empDamage))
+      self:_damageAsteroid(a, self.empDamage)
       if not a.alive then
         table.remove(self.asteroids, i)
       end
@@ -530,9 +545,7 @@ function GameModel:_damagePlayer()
   return true
 end
 
--- 모든 단계에 공통인 충돌. 단계 고유 충돌(보스)은 phase:resolveCollisions 가 맡는다.
-function GameModel:_resolveCollisions()
-  -- 플레이어 총알 × 적 / 소행성
+function GameModel:_resolvePlayerBulletCollisions()
   for bi = #self.bullets, 1, -1 do
     local b = self.bullets[bi]
     local hit = false
@@ -554,8 +567,9 @@ function GameModel:_resolveCollisions()
       end
     end
   end
+end
 
-  -- 소행성 × 플레이어 충돌: 플레이어 피격 + 소행성 파괴(점수/캡슐 없음)
+function GameModel:_resolveAsteroidPlayerCollisions()
   for _, a in ipairs(self.asteroids) do
     if a.alive and overlaps(a, self.player) then
       a.alive = false
@@ -571,14 +585,10 @@ function GameModel:_resolveCollisions()
       end
     end
   end
+end
 
-  -- 적(돌진 중) × 플레이어 몸통 충돌: 플레이어 피격 후 적은 소멸하지 않고 복귀
-  local aiCtx = {
-    rng = self.rng,
-    player = self.player,
-    width = self.width,
-    height = self.height,
-  }
+function GameModel:_resolveEnemyPlayerCollisions()
+  local aiCtx = self:_getAiCtx()
   for _, e in ipairs(self.enemies) do
     if e.alive and e.aiState == "charge" and overlaps(e, self.player) then
       self:_damagePlayer()
@@ -588,8 +598,9 @@ function GameModel:_resolveCollisions()
       end
     end
   end
+end
 
-  -- 적 총알 × 플레이어
+function GameModel:_resolveEnemyBulletCollisions()
   for i = #self.enemyBullets, 1, -1 do
     local eb = self.enemyBullets[i]
     if eb and overlaps(eb, self.player) then
@@ -600,8 +611,9 @@ function GameModel:_resolveCollisions()
       end
     end
   end
+end
 
-  -- Weaver 레이저 × 플레이어 (발사 1회당 최대 1회 피격)
+function GameModel:_resolveWeaverLaserCollisions()
   for _, e in ipairs(self.enemies) do
     if e.alive and e.kind == "weaver" and e.aiState == "laser" and not e.laserHit then
       local lw = e.laserWidth or 8
@@ -617,6 +629,15 @@ function GameModel:_resolveCollisions()
       end
     end
   end
+end
+
+-- 모든 단계에 공통인 충돌. 단계 고유 충돌(보스)은 phase:resolveCollisions 가 맡는다.
+function GameModel:_resolveCollisions()
+  self:_resolvePlayerBulletCollisions()
+  self:_resolveAsteroidPlayerCollisions()
+  self:_resolveEnemyPlayerCollisions()
+  self:_resolveEnemyBulletCollisions()
+  self:_resolveWeaverLaserCollisions()
 end
 
 --- 점수를 더하고 500점 단위를 넘길 때마다 유도탄을 1발 충전한다(상한 maxMissiles).

@@ -140,7 +140,7 @@ function AchievementModel:init(unlockedIds, stats)
     for i = 1, #unlockedIds do
       local id = unlockedIds[i]
       if BY_ID[id] and not self.unlocked[id] then
-        self:_unlock(id, {})
+        self:_unlock(id)
       end
     end
   end
@@ -165,7 +165,9 @@ function AchievementModel:_unlock(id, newly)
   local entry = BY_ID[id]
   local item = { id = id, title = entry.title, desc = entry.desc }
   self.unlockedOrder[#self.unlockedOrder + 1] = item
-  newly[#newly + 1] = item
+  if newly then
+    newly[#newly + 1] = item
+  end
 end
 
 local function unlockMilestones(self, milestones, value, key, newly)

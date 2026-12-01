@@ -35,6 +35,14 @@ function GameView:update(dt, game)
   self.audio:update(dt, game)
 end
 
+function GameView:playBgm(trackName)
+  return self.audio:playBgm(trackName)
+end
+
+function GameView:stopBgm()
+  self.audio:stopBgm()
+end
+
 --- @param gfx       table       love.graphics 또는 가짜
 --- @param game      table       GameModel (읽기 전용)
 --- @param highScore table|nil   HighScoreModel (읽기 전용)

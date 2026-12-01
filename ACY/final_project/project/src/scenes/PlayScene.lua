@@ -35,6 +35,7 @@ function PlayScene:init(ctx)
     sound = ctx.sound,
   })
   self.controller = InputController(ctx.isDown)
+  self.view:playBgm("stage")
 end
 
 function PlayScene:update(dt)
@@ -84,6 +85,9 @@ function PlayScene:keypressed(key)
 end
 
 function PlayScene:exit()
+  if self.view and self.view.stopBgm then
+    self.view:stopBgm()
+  end
   if self.ctx.saveAchievements then
     self.ctx.saveAchievements()
   end

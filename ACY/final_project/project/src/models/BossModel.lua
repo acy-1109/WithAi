@@ -24,6 +24,17 @@ local TURRET_FIRE_INTERVAL = 1.6
 local ENRAGED_TURRET_FIRE_INTERVAL = 1.1
 local TURRET_BULLET_SPEED = 200
 
+local function getPlayerCenter(player, width)
+  if not player then
+    return width * 0.5, 740
+  end
+  return player.x + (player.w or 0) * 0.5, player.y + (player.h or 0) * 0.5
+end
+
+local function spawnRadialBullet(out, x, y, angle, speed)
+  out[#out + 1] = BulletModel(x, y, math.cos(angle) * speed, math.sin(angle) * speed, 6, 6, "enemy")
+end
+
 local PatrolState, AimedState, SpiralState, LaserChargeState, LaserFireState
 
 PatrolState = { name = "patrol" }
@@ -63,7 +74,7 @@ function PatrolState.update(boss, dt, width, out)
     local cx, cy = boss:centerX(), boss:centerY()
     for k = 0, count - 1 do
       local a = (k / count) * math.pi * 2
-      out[#out + 1] = BulletModel(cx, cy, math.cos(a) * spd, math.sin(a) * spd, 6, 6, "enemy")
+      spawnRadialBullet(out, cx, cy, a, spd)
     end
   end
   boss.stateTimer = boss.stateTimer - dt
@@ -82,8 +93,7 @@ function AimedState.update(boss, dt, width, out, player)
   if boss.fireTimer <= 0 then
     boss.fireTimer = boss.enraged and 0.45 or 0.65
     local cx, cy = boss:centerX(), boss:centerY()
-    local tx = player and (player.x + (player.w or 0) * 0.5) or (width * 0.5)
-    local ty = player and (player.y + (player.h or 0) * 0.5) or 740
+    local tx, ty = getPlayerCenter(player, width)
     local baseAngle = math.atan2(ty - cy, tx - cx)
     local ways
     if boss:isTurretAlive("right") then
@@ -95,8 +105,7 @@ function AimedState.update(boss, dt, width, out, player)
     local step = 0.16
     local spd = BULLET_SPEED * 1.35 * (boss.enraged and ENRAGED_BULLET_MUL or 1)
     for idx = -half, half do
-      local a = baseAngle + idx * step
-      out[#out + 1] = BulletModel(cx, cy, math.cos(a) * spd, math.sin(a) * spd, 6, 6, "enemy")
+      spawnRadialBullet(out, cx, cy, baseAngle + idx * step, spd)
     end
   end
   boss.stateTimer = boss.stateTimer - dt
@@ -120,7 +129,7 @@ function SpiralState.update(boss, dt, width, out)
     local arms = 3
     for i = 0, arms - 1 do
       local a = boss.spiralAngle + (i * math.pi * 2 / arms)
-      out[#out + 1] = BulletModel(cx, cy, math.cos(a) * spd, math.sin(a) * spd, 6, 6, "enemy")
+      spawnRadialBullet(out, cx, cy, a, spd)
     end
     boss.spiralAngle = boss.spiralAngle + 0.35
   end
@@ -278,8 +287,7 @@ local function updateTurrets(boss, dt, width, out, player)
   if not (boss.turrets and #boss.turrets > 0 and out) then
     return
   end
-  local ptx = player and (player.x + (player.w or 0) * 0.5) or (width * 0.5)
-  local pty = player and (player.y + (player.h or 0) * 0.5) or 740
+  local ptx, pty = getPlayerCenter(player, width)
   local interval = boss.enraged and ENRAGED_TURRET_FIRE_INTERVAL or TURRET_FIRE_INTERVAL
   local spd = TURRET_BULLET_SPEED * (boss.enraged and ENRAGED_BULLET_MUL or 1)
   for i = 1, #boss.turrets do
@@ -291,7 +299,7 @@ local function updateTurrets(boss, dt, width, out, player)
         local tx, ty, tw, th = boss:getTurretRect(t)
         local cx, cy = tx + tw * 0.5, ty + th * 0.5
         local a = math.atan2(pty - cy, ptx - cx)
-        out[#out + 1] = BulletModel(cx - 3, cy - 3, math.cos(a) * spd, math.sin(a) * spd, 6, 6, "enemy")
+        spawnRadialBullet(out, cx - 3, cy - 3, a, spd)
       end
     end
   end

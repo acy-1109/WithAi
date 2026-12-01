@@ -145,3 +145,31 @@ h.test("AudioView BGM: 보스전 진입/종료 시 짧은 페이드 아웃 후 �
 
   return fadingOut and switchedToBoss and returnedToStage
 end)
+
+h.test("AudioView BGM: BGM 최대 볼륨이 주요 전투 SFX(fire)보다 낮아 SFX 가독성을 해치지 않는다", function()
+  local fake = makeFakeAudio()
+  local av = AudioView({ audio = fake.audio, sound = fake.sound })
+
+  local maxBgmVol = 0
+  for _, trackName in ipairs({ "title", "stage", "boss" }) do
+    av:playBgm(trackName)
+    for _ = 1, 15 do
+      av:update(0.1, trackName == "boss" and { enemies = {}, boss = { alive = true } } or { enemies = {}, boss = nil })
+    end
+    local src = av.bgmSources[trackName]
+    if src and src.volume > maxBgmVol then
+      maxBgmVol = src.volume
+    end
+    av:stopBgm()
+  end
+
+  av:play("fire")
+  local fireVol = 0
+  for _, s in ipairs(fake.sources) do
+    if s.playing and s.volume > fireVol and s ~= av.bgmSources.title and s ~= av.bgmSources.stage and s ~= av.bgmSources.boss then
+      fireVol = s.volume
+    end
+  end
+
+  return maxBgmVol > 0 and maxBgmVol <= 0.15 and fireVol > maxBgmVol
+end)

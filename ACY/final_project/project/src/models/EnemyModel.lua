@@ -123,7 +123,32 @@ function EnemyModel:updateEntry(dt)
   return false
 end
 
+local function getPlayerCenter(ctx, fallbackX, fallbackY)
+  local p = ctx and ctx.player
+  if not p then
+    return fallbackX, fallbackY
+  end
+  local px = p.centerX and p:centerX() or (p.x + (p.w or 0) * 0.5)
+  local py = p.centerY and p:centerY() or (p.y + (p.h or 0) * 0.5)
+  return px, py
+end
+
+function EnemyModel:changeAIState(nextState, ctx)
+  if self.stateObj and self.stateObj.exit then
+    self.stateObj.exit(self, ctx)
+  end
+  self.stateObj = nextState
+  self.aiState = nextState.name
+  if nextState.enter then
+    nextState.enter(self, ctx)
+  end
+end
+
 function EnemyModel:updateAI(dt, ctx)
+  if not self.alive or not self.stateObj then
+    return
+  end
+  self.stateObj.update(self, dt, ctx)
 end
 
 function EnemyModel:onPlayerCollision(ctx)
@@ -208,9 +233,7 @@ function ChargeState.enter(e, ctx)
   e.homeX = e.x
   e.homeY = e.y
   e.chargeTimer = 0
-  local p = ctx.player
-  local tx = p and (p.centerX and p:centerX() or (p.x + (p.w or 0) * 0.5)) or e:centerX()
-  local ty = p and (p.centerY and p:centerY() or (p.y + (p.h or 0) * 0.5)) or (ctx.height or 800)
+  local tx, ty = getPlayerCenter(ctx, e:centerX(), ctx.height or 800)
   local dx = tx - e:centerX()
   local dy = ty - e:centerY()
   local dist = math.sqrt(dx * dx + dy * dy)
@@ -284,24 +307,6 @@ function SprinterEnemy:shiftHome(dx, dy)
   self.homeY = self.homeY + dy
 end
 
-function SprinterEnemy:changeAIState(nextState, ctx)
-  if self.stateObj and self.stateObj.exit then
-    self.stateObj.exit(self, ctx)
-  end
-  self.stateObj = nextState
-  self.aiState = nextState.name
-  if nextState.enter then
-    nextState.enter(self, ctx)
-  end
-end
-
-function SprinterEnemy:updateAI(dt, ctx)
-  if not self.alive then
-    return
-  end
-  self.stateObj.update(self, dt, ctx)
-end
-
 function SprinterEnemy:onPlayerCollision(ctx)
   if self.aiState == "charge" then
     self:changeAIState(ReturnState, ctx)
@@ -340,16 +345,12 @@ end
 
 function SniperAimState.enter(e, ctx)
   e.aimTimer = SNIPER_AIM_TIME
-  local p = ctx.player
-  e.aimX = p and (p.centerX and p:centerX() or (p.x + (p.w or 0) * 0.5)) or e:centerX()
-  e.aimY = p and (p.centerY and p:centerY() or (p.y + (p.h or 0) * 0.5)) or (ctx.height or 800)
+  e.aimX, e.aimY = getPlayerCenter(ctx, e:centerX(), ctx.height or 800)
 end
 
 function SniperAimState.update(e, dt, ctx)
-  local p = ctx.player
-  if p then
-    e.aimX = p.centerX and p:centerX() or (p.x + (p.w or 0) * 0.5)
-    e.aimY = p.centerY and p:centerY() or (p.y + (p.h or 0) * 0.5)
+  if ctx and ctx.player then
+    e.aimX, e.aimY = getPlayerCenter(ctx, e.aimX, e.aimY)
   end
   e.aimTimer = e.aimTimer - dt
   if e.aimTimer <= 0 then
@@ -406,24 +407,6 @@ function SniperEnemy:init(x, y)
   self.firePause = 0
   self.aimX = x
   self.aimY = y
-end
-
-function SniperEnemy:changeAIState(nextState, ctx)
-  if self.stateObj and self.stateObj.exit then
-    self.stateObj.exit(self, ctx)
-  end
-  self.stateObj = nextState
-  self.aiState = nextState.name
-  if nextState.enter then
-    nextState.enter(self, ctx)
-  end
-end
-
-function SniperEnemy:updateAI(dt, ctx)
-  if not self.alive then
-    return
-  end
-  self.stateObj.update(self, dt, ctx)
 end
 
 local WEAVER_COOLDOWN = 3.5
@@ -502,24 +485,6 @@ end
 
 function WeaverEnemy:inFormation()
   return (not self.entering) and self.aiState ~= "laser"
-end
-
-function WeaverEnemy:changeAIState(nextState, ctx)
-  if self.stateObj and self.stateObj.exit then
-    self.stateObj.exit(self, ctx)
-  end
-  self.stateObj = nextState
-  self.aiState = nextState.name
-  if nextState.enter then
-    nextState.enter(self, ctx)
-  end
-end
-
-function WeaverEnemy:updateAI(dt, ctx)
-  if not self.alive then
-    return
-  end
-  self.stateObj.update(self, dt, ctx)
 end
 
 local FACTORY = {
