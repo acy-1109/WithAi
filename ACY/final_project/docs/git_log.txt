@@ -1,3 +1,11 @@
+6b535e7 2026-12-01 16:25:57 +0900 docs: 게임인공지능 제출 요건 보완
+ ACY/final_project/README.md                     |    9 +-
+ ACY/final_project/docs/git_log.txt              | 2557 +++++++++++++++++++++++
+ ACY/final_project/docs/report_게임인공지능.md   |   14 +-
+ ACY/final_project/git_log.txt                   |  386 ++--
+ ACY/final_project/worklogs/999_retrospective.md |   41 +-
+ 5 files changed, 2804 insertions(+), 203 deletions(-)
+
 d665511 2026-12-01 16:14:29 +0900 docs: git_log 청음 확인 커밋 반영
  ACY/final_project/git_log.txt | 11 +++++++++++
  1 file changed, 11 insertions(+)
