@@ -219,6 +219,7 @@ local EVENT_TO_SFX = {
   fire = "fire",
   missile_fired = "missile",
   enemy_destroyed = "explosion",
+  asteroid_destroyed = "explosion",
   player_hit = "player_hit",
   shield_broken = "shield_broken",
   emp_detonated = "emp",

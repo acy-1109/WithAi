@@ -62,6 +62,9 @@ function EffectsView:onEvent(ev)
   if ev.type == "enemy_destroyed" then
     self:_burst(ev.x, ev.y)
     self.flash = FLASH_TIME
+  elseif ev.type == "asteroid_destroyed" then
+    local color = ev.hasCapsule and { 0.45, 0.92, 1.0 } or { 0.85, 0.65, 0.45 }
+    self:_burst(ev.x, ev.y, 10, 0.4, 40, 120, color, 3)
   elseif ev.type == "bullet_split" then
     local color = (ev.kind == "player") and PLAYER_SPLIT_COLOR or SPLIT_COLOR
     self:_burst(ev.x, ev.y, 4, 0.16, 30, 45, color, 2)

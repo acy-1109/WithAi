@@ -10,6 +10,7 @@ local ShipCatalog = require("ShipCatalog")
 local EnemyModel = require("EnemyModel")
 local BulletModel = require("BulletModel")
 local ItemModel = require("ItemModel")
+local AsteroidModel = require("AsteroidModel")
 local homing = require("homing")
 local FormationPhase = require("FormationPhase")
 local WaveParser = require("WaveParser")
@@ -45,6 +46,9 @@ local SHIELD_INVINCIBLE_DURATION = 1.5
 local SHIELD_CLEAR_RADIUS = 120
 local EMP_DAMAGE = 5
 local EMP_COOLDOWN = 0.3
+local ASTEROID_SPAWN_INTERVAL = 5.5
+local ASTEROID_MAX_COUNT = 3
+local ASTEROID_CAPSULE_CHANCE = 0.35
 
 -- AABB 겹침
 local function overlaps(a, b)
@@ -80,6 +84,8 @@ function GameModel:reset()
   self.bullets = {}
   self.enemyBullets = {}
   self.enemies = {}
+  self.asteroids = {}
+  self.asteroidSpawnTimer = ASTEROID_SPAWN_INTERVAL
   self.items = {}
   self.score = 0
   self.lives = self.maxLives
@@ -188,6 +194,7 @@ end
 --   { type = "boss_appeared" }
 --   { type = "boss_hit", x = number, y = number }
 --   { type = "boss_destroyed", x = number, y = number }
+--   { type = "asteroid_destroyed", x = number, y = number, hasCapsule = boolean }
 -- 탄환 배열을 이동·분열(Sniper/트리플샷)·화면 밖 제거까지 일괄 갱신한다.
 local function updateBulletList(list, dt, width, height, game)
   for i = #list, 1, -1 do
@@ -282,6 +289,7 @@ function GameModel:update(dt, input)
   -- 적 총알 이동/분열/제거
   updateBulletList(self.enemyBullets, dt, self.width, self.height, self)
 
+  self:_updateAsteroids(dt)
   self:_resolveCollisions()
   self:_updateItems(dt)
   self.phase:resolveCollisions(self)
@@ -385,6 +393,65 @@ function GameModel:_damageEnemy(e, amount)
   return stillAlive
 end
 
+function GameModel:_damageAsteroid(a, amount)
+  local stillAlive = a:takeDamage(amount)
+  if not stillAlive then
+    self:addScore(a.score or 150)
+    self:_emit({
+      type = "asteroid_destroyed",
+      x = a:centerX(),
+      y = a:centerY(),
+      hasCapsule = a.hasCapsule,
+    })
+    if a.hasCapsule then
+      local kind = DROP_KINDS[self.rng:range(#DROP_KINDS)]
+      self:_spawnItem(kind, a:centerX(), a:centerY())
+    end
+  end
+  return stillAlive
+end
+
+function GameModel:_spawnAsteroid()
+  local hasCapsule = self.rng:nextFloat() < ASTEROID_CAPSULE_CHANCE
+  local margin = 24
+  local maxX = math.max(margin + 1, self.width - margin - 34)
+  local x = margin + self.rng:nextFloat() * (maxX - margin)
+  local vx = (self.rng:nextFloat() - 0.5) * 50
+  local vy = 75 + self.rng:nextFloat() * 45
+  local rotSpeed = (self.rng:nextFloat() - 0.5) * 3.0
+  self.asteroids[#self.asteroids + 1] = AsteroidModel(x, -40, {
+    vx = vx,
+    vy = vy,
+    rotSpeed = rotSpeed,
+    hasCapsule = hasCapsule,
+  })
+end
+
+function GameModel:_updateAsteroids(dt)
+  self.asteroidSpawnTimer = self.asteroidSpawnTimer - dt
+  if self.asteroidSpawnTimer <= 0 then
+    self.asteroidSpawnTimer = ASTEROID_SPAWN_INTERVAL
+    if #self.asteroids < ASTEROID_MAX_COUNT then
+      self:_spawnAsteroid()
+    end
+  end
+
+  for i = #self.asteroids, 1, -1 do
+    local a = self.asteroids[i]
+    a:update(dt)
+    if a.x < 0 then
+      a.x = 0
+      a.vx = math.abs(a.vx)
+    elseif a.x + a.w > self.width then
+      a.x = self.width - a.w
+      a.vx = -math.abs(a.vx)
+    end
+    if not a.alive or a:isOffscreen(self.width, self.height) then
+      table.remove(self.asteroids, i)
+    end
+  end
+end
+
 function GameModel:_detonateEmpBomb()
   self.bombCooldown = EMP_COOLDOWN
   local cleared = #self.enemyBullets
@@ -394,6 +461,16 @@ function GameModel:_detonateEmpBomb()
     local e = self.enemies[i]
     if e.alive and not e.entering then
       self:_damageEnemy(e, self.empDamage)
+    end
+  end
+
+  for i = #self.asteroids, 1, -1 do
+    local a = self.asteroids[i]
+    if a.alive then
+      self:_damageAsteroid(a, math.max(a.hp, self.empDamage))
+      if not a.alive then
+        table.remove(self.asteroids, i)
+      end
     end
   end
 
@@ -455,13 +532,41 @@ end
 
 -- 모든 단계에 공통인 충돌. 단계 고유 충돌(보스)은 phase:resolveCollisions 가 맡는다.
 function GameModel:_resolveCollisions()
-  -- 플레이어 총알 × 적
+  -- 플레이어 총알 × 적 / 소행성
   for bi = #self.bullets, 1, -1 do
     local b = self.bullets[bi]
+    local hit = false
     for _, e in ipairs(self.enemies) do
       if e.alive and not e.entering and overlaps(b, e) then
         self:_damageEnemy(e, b.damage or 1)
         table.remove(self.bullets, bi)
+        hit = true
+        break
+      end
+    end
+    if not hit then
+      for _, a in ipairs(self.asteroids) do
+        if a.alive and overlaps(b, a) then
+          self:_damageAsteroid(a, b.damage or 1)
+          table.remove(self.bullets, bi)
+          break
+        end
+      end
+    end
+  end
+
+  -- 소행성 × 플레이어 충돌: 플레이어 피격 + 소행성 파괴(점수/캡슐 없음)
+  for _, a in ipairs(self.asteroids) do
+    if a.alive and overlaps(a, self.player) then
+      a.alive = false
+      self:_emit({
+        type = "asteroid_destroyed",
+        x = a:centerX(),
+        y = a:centerY(),
+        hasCapsule = false,
+      })
+      self:_damagePlayer()
+      if self.lives <= 0 then
         break
       end
     end
