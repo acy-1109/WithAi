@@ -1,3 +1,14 @@
+d1261a1 2026-12-01 docs: 실게임 청음 확인 결과 반영
+ ACY/final_project/README.md                          | 6 +++---
+ ACY/final_project/docs/report_게임시스템설계.md      | 2 +-
+ ACY/final_project/docs/report_게임인공지능.md        | 2 +-
+ ACY/final_project/worklogs/020_2026-12-01_session.md | 7 +++----
+ 4 files changed, 8 insertions(+), 9 deletions(-)
+
+d424067 2026-12-01 docs: git_log 한글 및 최신 이력 복구
+ ACY/final_project/git_log.txt | 477 +++++++++++++++++++++---------------------
+ 1 file changed, 244 insertions(+), 233 deletions(-)
+
 34c2ba3 2026-12-01 docs: git_log UTF-8 인코딩 정정
  ACY/final_project/git_log.txt | Bin 294152 -> 147455 bytes
  1 file changed, 0 insertions(+), 0 deletions(-)
