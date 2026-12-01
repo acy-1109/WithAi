@@ -79,7 +79,19 @@
 | **Test** | `project/tests/r7_weaver_enemy_test.lua` | `+49 / -0` | 신규 AI 단위 테스트 |
 | **합계** | **4개 파일** | **`+76 / -2`** | — |
 
-- **해석**: 신규 적 1종을 추가할 때 로직 변경이 `EnemyModel.lua`(+24줄)에 집중되었고, `GameModel`·`FormationPhase`·`Scene`·`Controller`에는 0줄의 번짐만 발생했습니다. 이는 `EnemyModel.create` 팩토리와 `updateAI` 다형성, MVC 경계(`layer_check.lua`)가 신규 기능의 변경 반경을 성공적으로 격리했음을 보여줍니다.
+### 계층별 변경 덩어리(hunk) 실측
+- 기준 태그: `before-r7` = 커밋 `5ca8947`
+- 신규 적 커밋: `a2ae021`
+- 측정 명령: `git diff -U0 before-r7 HEAD -- ACY/final_project/project/src/<계층>`
+
+| 계층 | hunk 수 | 해석 |
+|---|---:|---|
+| `models/` | 3 | `WeaverEnemy` 모델 및 팩토리 등록에 집중 |
+| `views/` | 1 | `weaver` 표시만 추가 |
+| `controllers/` | 0 | 입력 책임은 기존 인터페이스를 재사용 |
+| `scenes/` | 0 | 씬 전환 흐름 변경 없이 기존 씬을 유지 |
+
+- **해석**: 신규 적 1종을 추가할 때 로직 변경이 `EnemyModel.lua`에 집중되었고, `GameModel`·`FormationPhase`·`Scene`·`Controller`에는 불필요한 번짐이 발생하지 않았습니다. 이는 `EnemyModel.create` 팩토리와 `updateAI` 다형성, MVC 경계(`layer_check.lua`)가 신규 기능의 변경 반경을 성공적으로 격리했음을 보여줍니다.
 
 ## 6. 알려진 문제와 한계
 - **BGM/SFX 실게임 체감 밸런스**: `AudioRecipes.lua`에서 BGM 볼륨을 `0.11~0.14` 대역으로 조정했고, 보스전 중첩 탄막과 EMP 폭발이 동시에 발생하는 상황을 포함해 실제 청음 확인을 완료했습니다.

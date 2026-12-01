@@ -85,15 +85,10 @@ for t in tests/*test*.lua; do lua "$t" src || exit 1; done
 - **게임 고도화 로드맵**: [docs/roadmap_게임고도화.md](docs/roadmap_게임고도화.md)
 - **웨이브 데이터 포맷 명세**: [docs/waves_format.md](docs/waves_format.md)
 - **작업 로그 및 최종 회고**: [worklogs/](worklogs/) (`001`~`020`, `999_retrospective.md`)
-- **Git 커밋 이력**: [git_log.txt](git_log.txt)
-
-## 데모 영상
-- **제출 전 필수 작업**: 데모 영상(권장 3~7분)을 업로드한 뒤 이곳에 공개 링크를 기입해야 합니다.
-- **현재 상태**: 저장소에는 아직 데모 영상 파일 또는 영상 링크가 없습니다.
-- **권장 시연 순서**: 기체 선택 → 기본 슈팅 플레이 → 업적 해금/조회 → 아이템·EMP·소행성 상호작용 → 보스전(레이저·호위·포탑) → 잘못된 웨이브 문자열 또는 깨진 하이스코어와 같은 예외 처리
+- **Git 커밋 이력**: [docs/git_log.txt](docs/git_log.txt)
+- **시연**: 과목 공지상 시연이 없으므로 데모 영상은 제출 항목이 아니며, 채점은 README·테스트·보고서·작업 로그를 기준으로 진행됩니다.
 
 ## 제출 압축 전 점검
-- [ ] 데모 영상 또는 공개 링크 포함
 - [ ] 최신 Git 커밋 로그와 제출물의 코드 상태 일치
 - [ ] `project/src/`, `project/tests/`, `docs/`, `worklogs/` 폴더 누락 여부 확인
 - [ ] 보고서 2개와 `999_retrospective.md` 내용 작성 완료
