@@ -82,7 +82,7 @@
 ### 계층별 변경 덩어리(hunk) 실측
 - 기준 태그: `before-r7` = 커밋 `5ca8947`
 - 신규 적 커밋: `a2ae021`
-- 측정 명령: `git diff -U0 before-r7 HEAD -- ACY/final_project/project/src/<계층>`
+- 측정 명령: `git diff -U0 before-r7 a2ae021 -- ACY/final_project/project/src/<계층>`
 
 | 계층 | hunk 수 | 해석 |
 |---|---:|---|
@@ -100,7 +100,7 @@
 
 ---
 
-## 7. 요구사항 매핑표 및 아키텍처·품질 개선 요약 (게임알고리즘 3A 관점)
+## 7. 요구사항 매핑표 및 아키텍처·품질 개선 요약 (게임인공지능 3A 관점)
 
 ### 7-1. 핵심 요구사항 매핑표
 | 요구사항 | 구현 모듈 | 검증 테스트 (`project/tests/`) | 상태 |

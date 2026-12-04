@@ -2,7 +2,7 @@
 
 - **학번 / 이름**: 2025391016 / 안찬영
 - **출발 코드**: 선택 B (`lua_tuto/mvc/week05/examples/galaga_states`)
-- **과목**: 게임알고리즘(3A) / 게임최적화기법(2A)
+- **과목**: 게임인공지능(3A) / 게임시스템설계(2A)
 
 ## 의존성 및 실행 환경
 
@@ -90,8 +90,8 @@ for t in tests/*test*.lua; do lua "$t" src || exit 1; done
 
 ## 제출 압축 전 점검
 - [ ] 최신 Git 커밋 로그와 제출물의 코드 상태 일치
-- [ ] `project/src/`, `project/tests/`, `docs/`, `worklogs/` 폴더 누락 여부 확인
-- [ ] 보고서 2개와 `999_retrospective.md` 내용 작성 완료
+- [x] `project/src/`, `project/tests/`, `docs/`, `worklogs/` 폴더 누락 여부 확인
+- [x] 보고서 2개와 `999_retrospective.md` 내용 작성 완료
 - [x] 게임 실행 및 `34 / 34` 헤드리스 테스트, 계층 검사 결과 재확인
 - [x] BGM/SFX 실게임 청음 확인
 
