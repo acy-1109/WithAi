@@ -1,55 +1,146 @@
-6b535e7 2026-12-01 16:25:57 +0900 docs: 게임인공지능 제출 요건 보완
- ACY/final_project/README.md                     |    9 +-
- ACY/final_project/docs/git_log.txt              | 2557 +++++++++++++++++++++++
- ACY/final_project/docs/report_게임인공지능.md   |   14 +-
- ACY/final_project/git_log.txt                   |  386 ++--
- ACY/final_project/worklogs/999_retrospective.md |   41 +-
+commit 84679c54ded17a3cbe4468f52f55cd9a7abb73cd
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-12-04 12:43:33 +0900
+
+    최종 문서 수정
+
+ ACY/final_project/README.md                                |  6 +++---
+ ...204\354\235\270\352\263\265\354\247\200\353\212\245.md" |  4 ++--
+ ACY/final_project/worklogs/001_2026-11-21_session.md       |  2 +-
+ ACY/final_project/worklogs/002_2026-11-22_session.md       |  2 +-
+ ACY/final_project/worklogs/003_2026-11-23_session.md       |  2 +-
+ ACY/final_project/worklogs/004_2026-11-24_session.md       |  2 +-
+ ACY/final_project/worklogs/005_2026-11-25_session.md       |  2 +-
+ ACY/final_project/worklogs/006_2026-11-28_session.md       | 12 ++++++------
+ ACY/final_project/worklogs/007_2026-11-28_session.md       |  2 +-
+ ACY/final_project/worklogs/008_2026-11-28_session.md       |  4 ++--
+ ACY/final_project/worklogs/009_2026-11-28_session.md       |  8 ++++----
+ ACY/final_project/worklogs/010_2026-11-28_session.md       | 14 +++++++-------
+ ACY/final_project/worklogs/011_2026-11-28_session.md       |  2 +-
+ ACY/final_project/worklogs/012_2026-11-28_session.md       |  2 +-
+ ACY/final_project/worklogs/013_2026-11-28_session.md       | 10 +++++-----
+ ACY/final_project/worklogs/014_2026-11-28_session.md       | 12 ++++++------
+ ACY/final_project/worklogs/015_2026-11-28_session.md       |  4 ++--
+ ACY/final_project/worklogs/016_2026-11-28_session.md       | 10 +++++-----
+ ACY/final_project/worklogs/017_2026-11-28_session.md       |  6 +++---
+ ACY/final_project/worklogs/018_2026-11-28_session.md       |  8 ++++----
+ ACY/final_project/worklogs/019_2026-12-01_session.md       | 10 +++++-----
+ ACY/final_project/worklogs/020_2026-12-01_session.md       | 11 +++++------
+ ACY/final_project/worklogs/999_retrospective.md            |  2 +-
+ 23 files changed, 68 insertions(+), 69 deletions(-)
+
+commit 3a16a682a3610bbffe3449c7be64af56c2feb15f
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 16:26:51 +0900
+
+    docs: 최종 제출 Git 로그 갱신
+
+ ACY/final_project/docs/git_log.txt | 8 ++++++++
+ ACY/final_project/git_log.txt      | 8 ++++++++
+ 2 files changed, 16 insertions(+)
+
+commit 6b535e7e254af901e5b77712cf29151e72def12b
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 16:25:57 +0900
+
+    docs: 게임인공지능 제출 요건 보완
+
+ ACY/final_project/README.md                        |    9 +-
+ ACY/final_project/docs/git_log.txt                 | 2557 ++++++++++++++++++++
+ ...235\270\352\263\265\354\247\200\353\212\245.md" |   14 +-
+ ACY/final_project/git_log.txt                      |  386 +--
+ ACY/final_project/worklogs/999_retrospective.md    |   41 +-
  5 files changed, 2804 insertions(+), 203 deletions(-)
 
-d665511 2026-12-01 16:14:29 +0900 docs: git_log 청음 확인 커밋 반영
+commit d665511db7afff70cfcee0a8fd305820122e433e
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 16:14:29 +0900
+
+    docs: git_log 청음 확인 커밋 반영
+
  ACY/final_project/git_log.txt | 11 +++++++++++
  1 file changed, 11 insertions(+)
 
-d1261a1 2026-12-01 16:13:46 +0900 docs: 실게임 청음 확인 결과 반영
- ACY/final_project/README.md                          | 6 +++---
- ACY/final_project/docs/report_게임시스템설계.md      | 2 +-
- ACY/final_project/docs/report_게임인공지능.md        | 2 +-
- ACY/final_project/worklogs/020_2026-12-01_session.md | 7 +++----
+commit d1261a19b2cfbfdd2f742eb5b497a79111a215d8
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 16:13:46 +0900
+
+    docs: 실게임 청음 확인 결과 반영
+
+ ACY/final_project/README.md                                        | 6 +++---
+ ...354\213\234\354\212\244\355\205\234\354\204\244\352\263\204.md" | 2 +-
+ ...354\236\204\354\235\270\352\263\265\354\247\200\353\212\245.md" | 2 +-
+ ACY/final_project/worklogs/020_2026-12-01_session.md               | 7 +++----
  4 files changed, 8 insertions(+), 9 deletions(-)
 
-d424067 2026-12-01 15:38:29 +0900 docs: git_log 한글 및 최신 이력 복구
+commit d424067bda1057a901086e255e7f80dcf60c4aa3
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 15:38:29 +0900
+
+    docs: git_log 한글 및 최신 이력 복구
+
  ACY/final_project/git_log.txt | 477 +++++++++++++++++++++---------------------
  1 file changed, 244 insertions(+), 233 deletions(-)
 
-34c2ba3 2026-12-01 15:36:09 +0900 docs: git_log UTF-8 인코딩 정정
+commit 34c2ba3dea603cdf53e013cda2043ba7348926a3
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 15:36:09 +0900
+
+    docs: git_log UTF-8 인코딩 정정
+
  ACY/final_project/git_log.txt | Bin 294152 -> 147455 bytes
  1 file changed, 0 insertions(+), 0 deletions(-)
 
-1660523 2026-12-01 15:35:31 +0900 docs: git_log 최신 커밋 이력 갱신
+commit 1660523756196a7713f950eff9559702f27bd919
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 15:35:31 +0900
+
+    docs: git_log 최신 커밋 이력 갱신
+
  ACY/final_project/git_log.txt | Bin 131558 -> 294152 bytes
  1 file changed, 0 insertions(+), 0 deletions(-)
 
-804d9be 2026-12-01 15:34:02 +0900 docs: 제출 문서 사실성 및 점검 항목 보완
- ACY/final_project/README.md                     | 13 +++++++++++--
- ACY/final_project/docs/report_게임시스템설계.md |  2 +-
- ACY/final_project/worklogs/999_retrospective.md |  6 +++---
+commit 804d9befbc3b6c6e5607192ff89d49a91a7f026a
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 15:34:02 +0900
+
+    docs: 제출 문서 사실성 및 점검 항목 보완
+
+ ACY/final_project/README.md                                 | 13 +++++++++++--
+ ...\234\354\212\244\355\205\234\354\204\244\352\263\204.md" |  2 +-
+ ACY/final_project/worklogs/999_retrospective.md             |  6 +++---
  3 files changed, 15 insertions(+), 6 deletions(-)
 
-a24b7e7 2026-12-01 15:21:39 +0900 최종 제출 전 문서 정리
+commit a24b7e7fea4c68fe0bdad4e8c5ffb555d118cf64
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 15:21:39 +0900
+
+    최종 제출 전 문서 정리
+
  ACY/final_project/README.md                        | 104 ++++++++++++++++-----
- ACY/final_project/docs/report_게임시스템설계.md    |  58 +++++++++++-
- ACY/final_project/docs/report_게임인공지능.md      | 100 ++++++++++++++++++--
- ACY/final_project/docs/roadmap_게임고도화.md       |  10 +-
+ ...212\244\355\205\234\354\204\244\352\263\204.md" |  58 +++++++++++-
+ ...235\270\352\263\265\354\247\200\353\212\245.md" | 100 ++++++++++++++++++--
+ ...236\204\352\263\240\353\217\204\355\231\224.md" |  10 +-
  ACY/final_project/docs/waves_format.md             |   4 +-
  ..._12_01_session.md => 020_2026-12-01_session.md} |  26 ++++--
  ACY/final_project/worklogs/999_retrospective.md    |  19 +++-
  7 files changed, 266 insertions(+), 55 deletions(-)
 
-6859d1c 2026-12-01 14:43:50 +0900 문서 업데이트
+commit 6859d1ca3574e9992203d054305fe6958afd555d
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 14:43:50 +0900
+
+    문서 업데이트
+
  .../worklogs/020_2026_12_01_session.md             | 52 ++++++++++++++++++++++
  1 file changed, 52 insertions(+)
 
-a4a1440 2026-12-01 14:42:47 +0900 리팩토링
+commit a4a1440d2271dbb1002755a51c2e2c34f4cc5f36
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 14:42:47 +0900
+
+    리팩토링
+
  .../project/src/models/AchievementModel.lua        |   6 +-
  ACY/final_project/project/src/models/BossModel.lua |  26 ++-
  .../project/src/models/EnemyModel.lua              |  93 +++------
@@ -63,7 +154,12 @@ a4a1440 2026-12-01 14:42:47 +0900 리팩토링
  ACY/final_project/project/tests/test_audio_bgm.lua |  28 +++
  11 files changed, 457 insertions(+), 338 deletions(-)
 
-9af53f7 2026-12-01 14:19:47 +0900 소행성, 보너스캡슐 추가
+commit 9af53f7a5f32348cfd7501359b2ce37ecb5ae6e8
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 14:19:47 +0900
+
+    소행성, 보너스캡슐 추가
+
  .vscode/tasks.json                                 |  51 +-----
  .../project/src/models/AsteroidModel.lua           |  63 +++++++
  ACY/final_project/project/src/models/GameModel.lua | 107 +++++++++++-
@@ -75,13 +171,23 @@ a4a1440 2026-12-01 14:42:47 +0900 리팩토링
  .../worklogs/019_2026-12-01_session.md             |  73 ++++++++
  9 files changed, 501 insertions(+), 46 deletions(-)
 
-d037771 2026-12-01 13:49:47 +0900 보스전 BGM 변경
+commit d0377710969355858b8a8a77824fe3d6ea2bd980
+Author: qmwnzpxo <talonflame0731@gmail.com>
+Date:   2026-12-01 13:49:47 +0900
+
+    보스전 BGM 변경
+
  ACY/final_project/project/src/views/AudioView.lua  | 206 +++++++++++++++++++++
  ACY/final_project/project/tests/test_audio_bgm.lua | 147 +++++++++++++++
  2 files changed, 353 insertions(+)
 
-11a8837 2026-11-28 15:40:26 +0900 feat: 웨이브 수직 진입·편대 부드러운 하강 연출 구현 및 충돌 루프 가드 보완
- ACY/final_project/docs/roadmap_게임고도화.md       |   3 +-
+commit 11a88371140896c886f650989fd6b75669eec7ff
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 15:40:26 +0900
+
+    feat: 웨이브 수직 진입·편대 부드러운 하강 연출 구현 및 충돌 루프 가드 보완
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" |   3 +-
  .../project/src/models/EnemyModel.lua              |  69 +++++++++++-
  ACY/final_project/project/src/models/GameModel.lua | 110 +++++++++++++------
  .../project/tests/achievement_overlay_test.lua     |   3 +
@@ -98,11 +204,21 @@ d037771 2026-12-01 13:49:47 +0900 보스전 BGM 변경
  .../worklogs/018_2026-11-28_session.md             |  59 +++++++++++
  15 files changed, 465 insertions(+), 38 deletions(-)
 
-2976339 2026-11-28 15:16:01 +0900 문서 작성
+commit 2976339a4b3d135c8919538bcea33c3f946fcea6
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 15:16:01 +0900
+
+    문서 작성
+
  .../worklogs/017_2026-11-28_session.md             | 47 ++++++++++++++++++++++
  1 file changed, 47 insertions(+)
 
-52d2cfb 2026-11-28 15:13:31 +0900 플레이어 3종 구현
+commit 52d2cfbc5d14d60bc0f2a0d3a3c6ebfc58eeddd5
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 15:13:31 +0900
+
+    플레이어 3종 구현
+
  ACY/final_project/project/src/main.lua             |   1 +
  ACY/final_project/project/src/models/GameModel.lua |  29 ++++--
  .../project/src/models/PlayerModel.lua             |  10 +-
@@ -115,13 +231,23 @@ d037771 2026-12-01 13:49:47 +0900 보스전 BGM 변경
  ACY/final_project/project/tests/test_ships.lua     | 112 +++++++++++++++++++++
  10 files changed, 251 insertions(+), 49 deletions(-)
 
-b1fd029 2026-11-28 14:45:23 +0900 향후 작업 제안 메모 변경
- ACY/final_project/docs/roadmap_게임고도화.md       | 22 ++++++++++++++++------
+commit b1fd029f633c25f21c8d88ace075d7b619ccaede
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 14:45:23 +0900
+
+    향후 작업 제안 메모 변경
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" | 22 ++++++++++++++++------
  .../worklogs/016_2026-11-28_session.md             | 15 ++++++++++++---
  2 files changed, 28 insertions(+), 9 deletions(-)
 
-842e48b 2026-11-28 14:40:55 +0900 사운드 추가
- ACY/final_project/docs/roadmap_게임고도화.md       |  16 +-
+commit 842e48b4c59852ffce22077bf329e3b9dc53eb65
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 14:40:55 +0900
+
+    사운드 추가
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" |  16 +-
  ACY/final_project/project/src/main.lua             |   2 +
  ACY/final_project/project/src/scenes/PlayScene.lua |  10 +-
  ACY/final_project/project/src/views/AudioView.lua  | 422 +++++++++++++++++++++
@@ -131,30 +257,55 @@ b1fd029 2026-11-28 14:45:23 +0900 향후 작업 제안 메모 변경
  .../worklogs/016_2026-11-28_session.md             |  56 +++
  8 files changed, 684 insertions(+), 11 deletions(-)
 
-e673423 2026-11-28 12:31:55 +0900 문서 및 015 세션 워크로그 업데이트 (4단계 tier4 부위 파괴 완료)
- ACY/final_project/docs/roadmap_게임고도화.md       | 10 +--
+commit e67342321898a900dc7480c7bc596dbadba8119c
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:31:55 +0900
+
+    문서 및 015 세션 워크로그 업데이트 (4단계 tier4 부위 파괴 완료)
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" | 10 +--
  .../worklogs/015_2026-11-28_session.md             | 77 ++++++++++++++++++++++
  2 files changed, 82 insertions(+), 5 deletions(-)
 
-c366f9e 2026-11-28 12:31:05 +0900 보스 터렛 추가
+commit c366f9e69b82c39ae500b857072c838782b05e84
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:31:05 +0900
+
+    보스 터렛 추가
+
  ACY/final_project/project/src/models/BossModel.lua | 124 ++++++++++++++-
  ACY/final_project/project/src/models/BossPhase.lua |  44 +++++-
  ACY/final_project/project/src/views/BossView.lua   |  41 +++++
  .../project/tests/boss_turret_test.lua             | 175 +++++++++++++++++++++
  4 files changed, 377 insertions(+), 7 deletions(-)
 
-8627717 2026-11-28 12:20:09 +0900 4단계 보스 고도화: tier2 레이저, tier3 호위 적, +5 주기 및 F1 치트
- ACY/final_project/docs/roadmap_게임고도화.md       | 20 +++---
+commit 86277176f90564d9b30b56cf5e51e35076ba2f64
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:20:09 +0900
+
+    4단계 보스 고도화: tier2 레이저, tier3 호위 적, +5 주기 및 F1 치트
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" | 20 +++---
  .../worklogs/014_2026-11-28_session.md             | 84 ++++++++++++++++++++++
  2 files changed, 96 insertions(+), 8 deletions(-)
 
-0426db6 2026-11-28 12:18:04 +0900 3단계 보스 패턴 추가
+commit 0426db6896275278bb161537891dfaf30678c3ae
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:18:04 +0900
+
+    3단계 보스 패턴 추가
+
  ACY/final_project/project/src/models/BossModel.lua |   1 +
  ACY/final_project/project/src/models/BossPhase.lua |  33 +++++++
  .../project/tests/boss_escort_test.lua             | 105 +++++++++++++++++++++
  3 files changed, 139 insertions(+)
 
-8db85d1 2026-11-28 12:12:59 +0900 보스 패턴 추가
+commit 8db85d1e5f565a06dc5f5b3f3ad92abadde96276
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:12:59 +0900
+
+    보스 패턴 추가
+
  ACY/final_project/project/src/models/BossModel.lua |  49 +++++-
  ACY/final_project/project/src/models/BossPhase.lua |  19 ++-
  .../project/src/models/FormationPhase.lua          |   4 +-
@@ -165,18 +316,33 @@ c366f9e 2026-11-28 12:31:05 +0900 보스 터렛 추가
  .../project/tests/boss_laser_test.lua              | 180 +++++++++++++++++++++
  8 files changed, 305 insertions(+), 14 deletions(-)
 
-df55d81 2026-11-28 12:04:53 +0900 문서 업데이트
- ACY/final_project/docs/roadmap_게임고도화.md       | 15 ++--
+commit df55d81dc7ada81226c1df02393a679dfbf25122
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:04:53 +0900
+
+    문서 업데이트
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" | 15 ++--
  .../worklogs/013_2026-11-28_session.md             | 99 ++++++++++++++++++++++
  2 files changed, 107 insertions(+), 7 deletions(-)
 
-8fd17cf 2026-11-28 12:02:57 +0900 EMP 연출 추가
+commit 8fd17cfff2589755b6afaa0278fc48bad78e2ede
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:02:57 +0900
+
+    EMP 연출 추가
+
  .../project/src/views/EffectsView.lua              | 38 ++++++++++++++++++++++
  ACY/final_project/project/src/views/GameView.lua   |  1 +
  ACY/final_project/project/tests/emp_bomb_test.lua  | 19 +++++++++++
  3 files changed, 58 insertions(+)
 
-b7fc740 2026-11-28 12:00:31 +0900 실드, 폭탄 추가
+commit b7fc74034016881802e10103baebf81e727bd75c
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 12:00:31 +0900
+
+    실드, 폭탄 추가
+
  ACY/.vscode/tasks.json                             |  45 ++++++++
  .../project/src/controllers/InputController.lua    |   7 +-
  ACY/final_project/project/src/models/BossPhase.lua |  44 +++++---
@@ -192,16 +358,31 @@ b7fc740 2026-11-28 12:00:31 +0900 실드, 폭탄 추가
  ACY/final_project/project/tests/shield_test.lua    | 117 ++++++++++++++++++++
  13 files changed, 555 insertions(+), 46 deletions(-)
 
-7336610 2026-11-28 11:09:59 +0900 다음 작업 제안 문서 추가
- ACY/final_project/docs/roadmap_게임고도화.md | 83 ++++++++++++++++++++++++++++
+commit 7336610ad005037cb5b9d0b6f291a9143bebff8d
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 11:09:59 +0900
+
+    다음 작업 제안 문서 추가
+
+ ...236\204\352\263\240\353\217\204\355\231\224.md" | 83 ++++++++++++++++++++++
  1 file changed, 83 insertions(+)
 
-81d289d 2026-11-28 11:05:07 +0900 문서 업데이트
+commit 81d289d0a2e71bdd67320a884f6c25cb4feb0215
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 11:05:07 +0900
+
+    문서 업데이트
+
  ACY/final_project/README.md                        |  3 ++
  .../worklogs/012_2026-11-28_session.md             | 62 ++++++++++++++++++++++
  2 files changed, 65 insertions(+)
 
-da24878 2026-11-28 11:04:15 +0900 weaver 공격 방식 변경
+commit da248785d2d5933b20cb3f294e678dbd71e42226
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 11:04:15 +0900
+
+    weaver 공격 방식 변경
+
  .../project/src/models/EnemyModel.lua              |  86 ++++++++++++++++--
  ACY/final_project/project/src/models/GameModel.lua |  28 +++++-
  .../project/src/views/EffectsView.lua              |   4 +-
@@ -210,42 +391,77 @@ da24878 2026-11-28 11:04:15 +0900 weaver 공격 방식 변경
  .../project/tests/r7_weaver_enemy_test.lua         | 100 +++++++++++++++++++++
  6 files changed, 276 insertions(+), 10 deletions(-)
 
-6a6f0be 2026-11-28 10:55:45 +0900 비주얼 개선 작업 로그(011) 및 README 테스트 안내 업데이트
+commit 6a6f0be256dc3afaea3d1cd94215970a7ac03f64
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:45 +0900
+
+    비주얼 개선 작업 로그(011) 및 README 테스트 안내 업데이트
+
  ACY/final_project/README.md                        |  5 ++
  .../worklogs/011_2026-11-28_session.md             | 98 ++++++++++++++++++++++
  2 files changed, 103 insertions(+)
 
-30ae611 2026-11-28 10:55:24 +0900 전 씬 공용 3단 패럴랙스 우주 배경 추가
+commit 30ae61153c90761b4ac2b705298fcba010c63221
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:24 +0900
+
+    전 씬 공용 3단 패럴랙스 우주 배경 추가
+
  ACY/final_project/project/src/main.lua             |   9 ++
  .../project/src/views/SpaceBackgroundView.lua      | 102 +++++++++++++++++++++
  ACY/final_project/project/tests/scene_test.lua     |   3 +-
  .../project/tests/space_background_test.lua        |  69 ++++++++++++++
  4 files changed, 182 insertions(+), 1 deletion(-)
 
-bf47f0a 2026-11-28 10:55:24 +0900 보스 네온 드레드노트 비주얼 및 상태 연출 구현
+commit bf47f0a0971db397287dce42f1729650e88e193a
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:24 +0900
+
+    보스 네온 드레드노트 비주얼 및 상태 연출 구현
+
  ACY/final_project/project/src/views/BossView.lua   | 129 ++++++++++++++++++---
  ACY/final_project/project/tests/boss_fsm_test.lua  |   2 +
  ACY/final_project/project/tests/boss_view_test.lua |  96 +++++++++++++++
  3 files changed, 214 insertions(+), 13 deletions(-)
 
-67d975b 2026-11-28 10:55:23 +0900 적 5종 네온 벡터 기체 비주얼 구현 및 관련 테스트 갱신
+commit 67d975b877e47a82bd8d87770769b616b8aec87f
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:23 +0900
+
+    적 5종 네온 벡터 기체 비주얼 구현 및 관련 테스트 갱신
+
  ACY/final_project/project/src/views/EnemyView.lua  | 185 +++++++++++++++++++--
  .../project/tests/enemy_view_test.lua              | 110 ++++++++++++
  .../project/tests/item_growth_test.lua             |  12 +-
  .../project/tests/r7_weaver_enemy_test.lua         |  13 +-
  4 files changed, 294 insertions(+), 26 deletions(-)
 
-c030dbb 2026-11-28 10:55:23 +0900 탄환 4종 네온 벡터 도형 및 진행 방향 회전 구현
+commit c030dbbbb2371be9ded56d7da4346c3d01a6c1b1
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:23 +0900
+
+    탄환 4종 네온 벡터 도형 및 진행 방향 회전 구현
+
  ACY/final_project/project/src/views/BulletView.lua | 177 +++++++++++++++++++--
  .../project/tests/bullet_view_test.lua             |  72 +++++++++
  2 files changed, 233 insertions(+), 16 deletions(-)
 
-d49422b 2026-11-28 10:55:22 +0900 플레이어 네온 벡터 전투기 비주얼 및 테스트 추가
+commit d49422bf9288c12ec27265404d4a6a0aa100ea13
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:55:22 +0900
+
+    플레이어 네온 벡터 전투기 비주얼 및 테스트 추가
+
  ACY/final_project/project/src/views/PlayerView.lua | 86 ++++++++++++++++++++--
  .../project/tests/player_view_test.lua             | 65 ++++++++++++++++
  2 files changed, 145 insertions(+), 6 deletions(-)
 
-a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP바 및 작업 로그 추가
+commit a942c6dad25da54c13614bbb9b299772314d5630
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:36:50 +0900
+
+    아이템 3종·보스 성장 연동·Tank HP바 및 작업 로그 추가
+
  ACY/final_project/project/src/models/BossPhase.lua |   5 +-
  .../project/src/models/BulletModel.lua             |   4 +-
  .../project/src/models/EnemyModel.lua              |   6 +-
@@ -263,11 +479,21 @@ a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP�
  .../worklogs/010_2026-11-28_session.md             | 157 +++++++++++++
  15 files changed, 722 insertions(+), 56 deletions(-)
 
-46c655d 2026-11-28 10:13:48 +0900 문서 업데이트
+commit 46c655db58ae2fdb9368711feb61ac5e5872092b
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:13:48 +0900
+
+    문서 업데이트
+
  .../worklogs/009_2026-11-28_session.md             | 120 +++++++++++++++++++++
  1 file changed, 120 insertions(+)
 
-3a76ed1 2026-11-28 10:13:03 +0900 웨이브 구성 추가
+commit 3a76ed15abb68d8e3b3f8a5dbdf0fdd3782d06e0
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 10:13:03 +0900
+
+    웨이브 구성 추가
+
  ACY/final_project/README.md                        |  4 +-
  ACY/final_project/project/src/models/BossPhase.lua | 33 ++++++--
  .../project/src/models/FormationPhase.lua          | 11 ++-
@@ -277,7 +503,12 @@ a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP�
  .../worklogs/008_2026-11-28_session.md             | 92 ++++++++++++++++++++++
  7 files changed, 348 insertions(+), 11 deletions(-)
 
-872b649 2026-11-28 09:59:53 +0900 메인화면 버튼으로 변경
+commit 872b64953bfc900bde4f459afa8e06c15f3abd47
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 09:59:53 +0900
+
+    메인화면 버튼으로 변경
+
  ACY/final_project/README.md                        |  15 +-
  ACY/final_project/git_log.txt                      |  18 ++-
  .../project/src/scenes/TitleScene.lua              |  54 ++++---
@@ -288,7 +519,12 @@ a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP�
  .../worklogs/007_2026-11-28_session.md             | 111 ++++++++++++++
  8 files changed, 448 insertions(+), 54 deletions(-)
 
-29d7eb1 2026-11-28 09:48:51 +0900 업적 추가
+commit 29d7eb1d57ab76ab489f8cb8c05824df442fcac9
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 09:48:51 +0900
+
+    업적 추가
+
  ACY/final_project/git_log.txt                      |  11 +-
  ACY/final_project/project/src/main.lua             |  24 ++
  .../project/src/models/AchievementModel.lua        | 273 ++++++++++++++++++++-
@@ -305,18 +541,33 @@ a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP�
  .../worklogs/006_2026-11-28_session.md             |  34 ++-
  14 files changed, 1207 insertions(+), 29 deletions(-)
 
-9d648ad 2026-11-28 09:34:32 +0900 스프린터 대시 속도 증가
+commit 9d648ad35af6a47e20660e4ba310eac582daf8d3
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 09:34:32 +0900
+
+    스프린터 대시 속도 증가
+
  ACY/final_project/project/src/models/EnemyModel.lua | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)
 
-4f48dd3 2026-11-28 09:31:06 +0900 버그 수정
+commit 4f48dd3889c837800ff7f1092cebb04f1cc20472
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 09:31:06 +0900
+
+    버그 수정
+
  ACY/final_project/git_log.txt                      |  15 ++-
  ACY/final_project/project/src/models/GameModel.lua |  14 ++-
  .../project/tests/r7_weaver_enemy_test.lua         |  18 ++++
  .../worklogs/006_2026-11-28_session.md             | 113 +++++++++++++++++++++
  4 files changed, 155 insertions(+), 5 deletions(-)
 
-0ff7272 2026-11-28 09:26:39 +0900 wave 종류 증가
+commit 0ff72724a312ae86ae4e5f892b3c81ded380a688
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-28 09:26:39 +0900
+
+    wave 종류 증가
+
  .../project/src/models/EnemyModel.lua              |  3 +-
  .../project/src/models/FormationPhase.lua          | 14 ++--
  ACY/final_project/project/src/models/GameModel.lua | 15 +++-
@@ -326,12 +577,22 @@ a942c6d 2026-11-28 10:36:50 +0900 아이템 3종·보스 성장 연동·Tank HP�
  .../project/tests/r4_enemy_ai_test.lua             | 34 ++++++++
  7 files changed, 211 insertions(+), 45 deletions(-)
 
-e73148c 2026-11-25 21:10:01 +0900 docs: 005 작업 로그 및 git_log.txt 업데이트
+commit e73148cad0d2a36a9af80e9e37ade32a00f8685e
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-25 21:10:01 +0900
+
+    docs: 005 작업 로그 및 git_log.txt 업데이트
+
  ACY/final_project/git_log.txt                      | 1841 +++++++++++++++++++-
  .../worklogs/005_2026-11-25_session.md             |   91 +
  2 files changed, 1931 insertions(+), 1 deletion(-)
 
-a45ac48 2026-11-25 21:09:36 +0900 feat: 유도탄 추격 개선·탄수 제한(3발)·500점 충전 및 HUD 표시
+commit a45ac48756acd3c94ba40067ad7d4aa63d1b85cd
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-25 21:09:36 +0900
+
+    feat: 유도탄 추격 개선·탄수 제한(3발)·500점 충전 및 HUD 표시
+
  ACY/final_project/project/src/models/BossPhase.lua |  2 +-
  ACY/final_project/project/src/models/GameModel.lua | 64 ++++++++++++++++++++--
  ACY/final_project/project/src/views/HudView.lua    | 16 +++++-
@@ -339,7 +600,12 @@ a45ac48 2026-11-25 21:09:36 +0900 feat: 유도탄 추격 개선·탄수 제한(3
  .../project/tests/missile_ammo_test.lua            | 64 ++++++++++++++++++++++
  5 files changed, 181 insertions(+), 8 deletions(-)
 
-3191296 2026-11-25 21:09:36 +0900 feat: 체력 회복 아이템 Model/View 및 테스트 구현
+commit 3191296cd9ea0ae992a75b64c1b92a42c1277358
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-25 21:09:36 +0900
+
+    feat: 체력 회복 아이템 Model/View 및 테스트 구현
+
  ACY/final_project/project/src/models/ItemModel.lua |  81 ++++++++++++++++
  ACY/final_project/project/src/views/GameView.lua   |   2 +
  ACY/final_project/project/src/views/ItemView.lua   |  61 ++++++++++++
@@ -347,20 +613,35 @@ a45ac48 2026-11-25 21:09:36 +0900 feat: 유도탄 추격 개선·탄수 제한(3
  ACY/final_project/project/tests/item_view_test.lua |  57 ++++++++++++
  5 files changed, 304 insertions(+)
 
-497426e 2026-11-24 21:35:07 +0900 문서 업데이트
+commit 497426e8f335e96d6988a9c88565dc019ba622b8
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-24 21:35:07 +0900
+
+    문서 업데이트
+
  ACY/final_project/git_log.txt                      | 36 +++++++++-
  .../worklogs/003_2026-11-23_session.md             |  4 +-
  .../worklogs/004_2026-11-24_session.md             | 77 ++++++++++++++++++++++
  3 files changed, 114 insertions(+), 3 deletions(-)
 
-a2ae021 2026-11-24 20:33:07 +0900 R7 새 적 종류 WeaverEnemy 추가
+commit a2ae0213860ccb4da7f2267035757b8e4ea0a11c
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-24 20:33:07 +0900
+
+    R7 새 적 종류 WeaverEnemy 추가
+
  .../project/src/models/EnemyModel.lua              | 24 +++++++++++
  ACY/final_project/project/src/views/EnemyView.lua  |  1 +
  ACY/final_project/project/src/waves.txt            |  4 +-
  .../project/tests/r7_weaver_enemy_test.lua         | 49 ++++++++++++++++++++++
  4 files changed, 76 insertions(+), 2 deletions(-)
 
-5ca8947 2026-11-24 20:17:06 +0900 베스트레코드 표시
+commit 5ca89479d97b1df0f262674f3df663052091f1a4
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-24 20:17:06 +0900
+
+    베스트레코드 표시
+
  ACY/final_project/project/src/scenes/PlayScene.lua |  2 +-
  .../project/src/scenes/TitleScene.lua              |  3 +-
  ACY/final_project/project/src/views/GameView.lua   |  9 ++---
@@ -369,7 +650,12 @@ a2ae021 2026-11-24 20:33:07 +0900 R7 새 적 종류 WeaverEnemy 추가
  .../project/tests/r6_highscore_test.lua            | 42 ++++++++++++++++++++++
  6 files changed, 60 insertions(+), 10 deletions(-)
 
-7cf3e5f 2026-11-24 20:08:35 +0900 R6 하이스코어, 불러오기 구현
+commit 7cf3e5f5a6fc5577f1bd76396b29f6c73de96510
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-24 20:08:35 +0900
+
+    R6 하이스코어, 불러오기 구현
+
  ACY/final_project/project/src/main.lua             |  7 ++
  .../project/src/models/HighScoreModel.lua          | 48 +++++++++++++
  .../project/src/scenes/ResultScene.lua             | 11 ++-
@@ -377,7 +663,12 @@ a2ae021 2026-11-24 20:33:07 +0900 R7 새 적 종류 WeaverEnemy 추가
  .../project/tests/r6_highscore_test.lua            | 79 ++++++++++++++++++++++
  5 files changed, 151 insertions(+), 4 deletions(-)
 
-b5c4827 2026-11-23 22:10:32 +0900 R5 구현
+commit b5c4827683da375f82cbba2701d18f34b8c2c898
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-23 22:10:32 +0900
+
+    R5 구현
+
  ACY/final_project/git_log.txt                      |  23 +++-
  .../project/src/models/AchievementModel.lua        |  80 ++++++++++++
  ACY/final_project/project/src/scenes/PlayScene.lua |   9 +-
@@ -388,7 +679,12 @@ b5c4827 2026-11-23 22:10:32 +0900 R5 구현
  .../worklogs/003_2026-11-23_session.md             |  61 +++++++++
  8 files changed, 335 insertions(+), 6 deletions(-)
 
-4fcd23c 2026-11-22 17:53:58 +0900 TANK 구현
+commit 4fcd23ce6f1c5af9f5ad1e4e07dad37e8d933d63
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:53:58 +0900
+
+    TANK 구현
+
  ACY/final_project/git_log.txt                      | 24 ++++++++---
  .../project/src/models/EnemyModel.lua              | 23 +++++++++-
  ACY/final_project/project/src/models/GameModel.lua |  3 +-
@@ -396,7 +692,12 @@ b5c4827 2026-11-23 22:10:32 +0900 R5 구현
  .../worklogs/002_2026-11-22_session.md             | 50 +++++++++++++++++++---
  5 files changed, 111 insertions(+), 17 deletions(-)
 
-1cea4d0 2026-11-22 17:47:29 +0900 보스 FSM 구현
+commit 1cea4d030b067f7e496bf8218ca875374f7a6eae
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:47:29 +0900
+
+    보스 FSM 구현
+
  ACY/final_project/project/src/models/BossModel.lua | 141 ++++++++++++++++++---
  ACY/final_project/project/src/models/BossPhase.lua |   9 +-
  ACY/final_project/project/src/views/BossView.lua   |   6 +-
@@ -404,7 +705,12 @@ b5c4827 2026-11-23 22:10:32 +0900 R5 구현
  ACY/final_project/project/tests/boss_fsm_test.lua  | 111 ++++++++++++++++
  5 files changed, 247 insertions(+), 24 deletions(-)
 
-df649f5 2026-11-22 17:41:04 +0900 문서 작성 및 웨이브 표시
+commit df649f57d3c028a49031dbb11c0fab1a2c50ce71
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:41:04 +0900
+
+    문서 작성 및 웨이브 표시
+
  ACY/final_project/git_log.txt                      | 195 +++++++++++++++++++++
  .../project/src/models/FormationPhase.lua          |   4 +-
  ACY/final_project/project/src/models/GameModel.lua |   2 +
@@ -414,7 +720,12 @@ df649f5 2026-11-22 17:41:04 +0900 문서 작성 및 웨이브 표시
  .../worklogs/002_2026-11-22_session.md             | 122 +++++++++++++
  7 files changed, 377 insertions(+), 8 deletions(-)
 
-aaa553f 2026-11-22 17:25:59 +0900 Sniper 트리플 샷 구현
+commit aaa553fb3943f901fe92240545631904313ca9ed
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:25:59 +0900
+
+    Sniper 트리플 샷 구현
+
  .../project/src/models/EnemyModel.lua              |  1 +
  ACY/final_project/project/src/models/GameModel.lua |  4 ++-
  ACY/final_project/project/src/views/BulletView.lua | 24 +++++++--------
@@ -422,21 +733,42 @@ aaa553f 2026-11-22 17:25:59 +0900 Sniper 트리플 샷 구현
  .../project/tests/r4_enemy_ai_test.lua             | 16 ++++++++--
  5 files changed, 57 insertions(+), 22 deletions(-)
 
-8b3c3e4 2026-11-22 17:12:31 +0900 R4 SniperEnemy FSM(wait->aim->fire) 및 3갈래 분열탄 구현
+commit 8b3c3e4e723bfa89fb8dfb2878e32c99c97b48c2
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:12:31 +0900
+
+    R4 SniperEnemy FSM(wait->aim->fire) 및 3갈래 분열탄 구현
+
  .../project/src/models/BulletModel.lua             |  37 ++++++-
  .../project/src/models/EnemyModel.lua              | 107 ++++++++++++++++++++-
  ACY/final_project/project/src/models/GameModel.lua |  16 ++-
  .../project/tests/r4_enemy_ai_test.lua             |  48 ++++++++-
  4 files changed, 201 insertions(+), 7 deletions(-)
 
-bd098c7 2026-11-22 17:12:24 +0900 R4 SprinterEnemy FSM(wait->charge->return) 구현
+commit bd098c7bb8b5162124115cb12fd6f92fa914c04d
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-22 17:12:24 +0900
+
+    R4 SprinterEnemy FSM(wait->charge->return) 구현
+
  .../project/src/models/EnemyModel.lua              | 142 +++++++++++++++++-
  ACY/final_project/project/src/models/GameModel.lua |  45 +++++-
  .../project/tests/r4_enemy_ai_test.lua             | 163 +++++++++++++++++++++
  3 files changed, 346 insertions(+), 4 deletions(-)
 
-e4d3a21 2026-11-21 15:45:32 +0900 Merge remote-tracking branch 'upstream/main'
-e4cc1d8 2026-11-21 15:43:01 +0900 R3 적 종류 구현
+commit e4d3a214b987d5de763cac7c3d10ded20b9ac835
+Merge: e4cc1d8 a2b1e07
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 15:45:32 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit e4cc1d8f8c52825391a9de1c57744e98b1326a44
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 15:43:01 +0900
+
+    R3 적 종류 구현
+
  .../project/src/models/EnemyModel.lua              | 97 +++++++++++++++++++++-
  ACY/final_project/project/src/models/GameModel.lua | 15 ++--
  ACY/final_project/project/src/views/EnemyView.lua  | 20 ++++-
@@ -445,11 +777,21 @@ e4cc1d8 2026-11-21 15:43:01 +0900 R3 적 종류 구현
  .../worklogs/001_2026-11-21_session.md             | 38 +++++++--
  6 files changed, 268 insertions(+), 44 deletions(-)
 
-a2b1e07 2026-11-21 15:37:00 +0900 가이드 추가
+commit a2b1e07a81a3d959aa905308f97c847be0044023
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 15:37:00 +0900
+
+    가이드 추가
+
  docs/ai/graduate-career-guide-ai-era.md | 368 ++++++++++++++++++++++++++++++++
  1 file changed, 368 insertions(+)
 
-ba2a274 2026-11-21 15:20:58 +0900 R2 웨이브파서 구현
+commit ba2a2740a922e916d51dc53deca681a989677d00
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 15:20:58 +0900
+
+    R2 웨이브파서 구현
+
  ACY/final_project/docs/waves_format.md             | 36 ++++++--
  ACY/final_project/project/src/main.lua             |  3 +
  ACY/final_project/project/src/models/GameModel.lua | 15 +++-
@@ -461,7 +803,12 @@ ba2a274 2026-11-21 15:20:58 +0900 R2 웨이브파서 구현
  .../worklogs/001_2026-11-21_session.md             | 51 +++++++++--
  9 files changed, 314 insertions(+), 17 deletions(-)
 
-9953a97 2026-11-21 15:09:23 +0900 스킬 추가
+commit 9953a97a7f09c847bc30754c6379af66f37a1d52
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 15:09:23 +0900
+
+    스킬 추가
+
  .../.agents/skills/deterministic-ai-guard/SKILL.md | 26 +++++++++
  ACY/final_project/project/src/main.lua             |  2 +
  .../project/src/scenes/DifficultyScene.lua         | 48 ++++++++++++++++
@@ -472,7 +819,12 @@ ba2a274 2026-11-21 15:20:58 +0900 R2 웨이브파서 구현
  .../worklogs/001_2026-11-21_session.md             | 66 +++++++++++++++++-----
  8 files changed, 219 insertions(+), 14 deletions(-)
 
-60d2484 2026-11-21 14:30:13 +0900 기말과제 틀
+commit 60d248477f683c116a827300f3cd0abc08c986e8
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 14:30:13 +0900
+
+    기말과제 틀
+
  .../.agents/agents/love2d-architect.md             |  25 ++
  .../.agents/agents/love2d-feature-scaffold.md      |  23 ++
  ACY/final_project/.agents/agents/lua-expert.md     |  26 +++
@@ -495,8 +847,8 @@ ba2a274 2026-11-21 15:20:58 +0900 R2 웨이브파서 구현
  .../.agents/workflows/prompt-expert.md             |  24 ++
  .../.agents/workflows/start-session.md             |  13 ++
  ACY/final_project/README.md                        |  28 +++
- ACY/final_project/docs/report_게임시스템설계.md    |  22 ++
- ACY/final_project/docs/report_게임인공지능.md      |  31 +++
+ ...212\244\355\205\234\354\204\244\352\263\204.md" |  22 ++
+ ...235\270\352\263\265\354\247\200\353\212\245.md" |  31 +++
  ACY/final_project/docs/waves_format.md             |   8 +
  ACY/final_project/project/src/conf.lua             |  10 +
  .../project/src/controllers/InputController.lua    |  51 +++++
@@ -535,13 +887,29 @@ ba2a274 2026-11-21 15:20:58 +0900 R2 웨이브파서 구현
  ACY/final_project/worklogs/999_retrospective.md    |  15 ++
  60 files changed, 2607 insertions(+)
 
-ec37515 2026-11-21 12:21:21 +0900 메타테이블 과제
+commit ec3751563c09a7ae8fab4aed198487cb898bf551
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 12:21:21 +0900
+
+    메타테이블 과제
+
  ACY/08_metatables/metatable_tasks.lua      | 135 +++++++++++++++++++++
  ACY/08_metatables/metatable_tasks_test.lua | 185 +++++++++++++++++++++++++++++
  2 files changed, 320 insertions(+)
 
-16aea85 2026-11-21 12:09:33 +0900 Merge remote-tracking branch 'upstream/main'
-88e8117 2026-11-21 11:51:56 +0900 added report for metatable
+commit 16aea8543c28ab7c6df9ed1804a438a7ecce4cf9
+Merge: 91d59fb 88e8117
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 12:09:33 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit 88e81179fe52097b566982d3d244148cc14de6d0
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 11:51:56 +0900
+
+    added report for metatable
+
  lua_tuto/08_metatables.md                          |   2 +
  lua_tuto/README.md                                 |   1 +
  lua_tuto/assignments/08_metatables/README.md       |  91 ++++++++++
@@ -549,18 +917,28 @@ ec37515 2026-11-21 12:21:21 +0900 메타테이블 과제
  .../08_metatables/metatable_tasks_test.lua         | 183 +++++++++++++++++++++
  5 files changed, 337 insertions(+)
 
-a91afb8 2026-11-21 11:43:50 +0900 final report
+commit a91afb87d4479452a729b4679f6687e35e9b81b8
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 11:43:50 +0900
+
+    final report
+
  docs/ai/prompt-engineering-guide-student.md        |   6 +-
- .../공지_게임시스템설계(2A)_기말과제_바이브코딩.md |  89 ++++++++++
- .../공지_게임인공지능(3A)_기말과제_바이브코딩.md   |  98 +++++++++++
- .../exams/공지_기말과제_공통명세_바이브코딩.md     | 180 +++++++++++++++++++++
- lua_tuto/mvc/skill_agent/강사노트.md               |   3 +-
- lua_tuto/mvc/skill_agent/기말과제_채점표.md        |  89 ++++++++++
- lua_tuto/mvc/skill_agent/작성_가이드.md            |   2 +-
- lua_tuto/mvc/skill_agent/프롬프트_예시집.md        |   2 +-
+ ...235\264\353\270\214\354\275\224\353\224\251.md" |  89 ++++++++++
+ ...235\264\353\270\214\354\275\224\353\224\251.md" |  98 +++++++++++
+ ...235\264\353\270\214\354\275\224\353\224\251.md" | 180 +++++++++++++++++++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |   3 +-
+ ...40\234_\354\261\204\354\240\220\355\221\234.md" |  89 ++++++++++
+ ...04\261_\352\260\200\354\235\264\353\223\234.md" |   2 +-
+ ...12\270_\354\230\210\354\213\234\354\247\221.md" |   2 +-
  8 files changed, 464 insertions(+), 5 deletions(-)
 
-379cdef 2026-11-21 11:03:09 +0900 updated agents
+commit 379cdef1e7a5d95b2d32bc2d431e75951b7fe662
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 11:03:09 +0900
+
+    updated agents
+
  .agents/agents/love2d-architect.md                 |  25 +++
  .agents/agents/love2d-feature-scaffold.md          |  23 +++
  .agents/agents/lua-expert.md                       |  26 +++
@@ -593,26 +971,42 @@ a91afb8 2026-11-21 11:43:50 +0900 final report
  .../skills/love2d-feature-scaffold/SKILL.md        |  23 +++
  .../kit/.agents/skills/lua-expert/SKILL.md         |  24 +++
  .../kit/.agents/workflows/prompt-expert.md         |  24 +++
- lua_tuto/mvc/skill_agent/사용법_명시적_암시적.md   | 200 +++++++++++++++++++++
+ ...40\201_\354\225\224\354\213\234\354\240\201.md" | 200 +++++++++++++++++++++
  33 files changed, 1045 insertions(+), 33 deletions(-)
 
-91d59fb 2026-11-21 10:37:14 +0900 Merge remote-tracking branch 'upstream/main'
-b7b7f64 2026-11-21 10:30:35 +0900 과제 제출
- ACY/06_dungeon/REPORT.md                       | 181 ++++++++++++
- ACY/06_dungeon/controllers/shop_controller.lua |  14 +-
- ACY/06_dungeon/main.lua                        |  17 +-
- ACY/06_dungeon/models/achievement_model.lua    |  37 ++-
- ACY/06_dungeon/models/game_model.lua           |  39 ++-
- ACY/06_dungeon/skills/lua-expert-SKILL.md      |  18 ++
- ACY/06_dungeon/test/dungeon_test.lua           | 125 ++++++++-
- ACY/06_dungeon/tests/dungeon_test.lua          | 374 +++++++++++++++++++++++++
- ACY/06_dungeon/views/command_view.lua          |   2 +-
- ACY/06_dungeon/views/log_view.lua              |  15 +-
- ACY/06_dungeon_연습문제_정답.md                |  91 ++++++
- ACY/2025391016_안찬영_MVC퀴즈.zip              | Bin 0 -> 38962 bytes
+commit 91d59fb945784d8cf2243af20cfc66290affea24
+Merge: b7b7f64 9e46cd6
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 10:37:14 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit b7b7f644b8479ab16b3e166ca867f2cb45573e21
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-21 10:30:35 +0900
+
+    과제 제출
+
+ ACY/06_dungeon/REPORT.md                           | 181 ++++++++++
+ ACY/06_dungeon/controllers/shop_controller.lua     |  14 +-
+ ACY/06_dungeon/main.lua                            |  17 +-
+ ACY/06_dungeon/models/achievement_model.lua        |  37 +-
+ ACY/06_dungeon/models/game_model.lua               |  39 ++-
+ ACY/06_dungeon/skills/lua-expert-SKILL.md          |  18 +
+ ACY/06_dungeon/test/dungeon_test.lua               | 125 ++++++-
+ ACY/06_dungeon/tests/dungeon_test.lua              | 374 +++++++++++++++++++++
+ ACY/06_dungeon/views/command_view.lua              |   2 +-
+ ACY/06_dungeon/views/log_view.lua                  |  15 +-
+ ...54\270\354\240\234_\354\240\225\353\213\265.md" |  91 +++++
+ ...54\354\230\201_MVC\355\200\264\354\246\210.zip" | Bin 0 -> 38962 bytes
  12 files changed, 866 insertions(+), 47 deletions(-)
 
-9e46cd6 2026-11-21 10:23:17 +0900 skill_agent
+commit 9e46cd69864c0b6e515dd8f5de76ef410b4b6701
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 10:23:17 +0900
+
+    skill_agent
+
  {.antigravity => .agents}/rules/lua-expert.md      |   0
  {.antigravity => .agents}/rules/lua-love2d.md      |   0
  .../rules/project-core.md                          |   4 +
@@ -642,18 +1036,34 @@ b7b7f64 2026-11-21 10:30:35 +0900 과제 제출
  .../kit/.agents/skills/worklog-writer/SKILL.md     |  54 +++
  .../kit/.agents/workflows/end-session.md           |  13 +
  .../kit/.agents/workflows/start-session.md         |  13 +
- lua_tuto/mvc/skill_agent/강사노트.md               |  86 +++++
- lua_tuto/mvc/skill_agent/작성_가이드.md            | 381 +++++++++++++++++++++
- lua_tuto/mvc/skill_agent/프롬프트_예시집.md        | 286 ++++++++++++++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  86 +++++
+ ...04\261_\352\260\200\354\235\264\353\223\234.md" | 381 +++++++++++++++++++++
+ ...12\270_\354\230\210\354\213\234\354\247\221.md" | 286 ++++++++++++++++
  32 files changed, 1615 insertions(+), 8 deletions(-)
 
-a884009 2026-11-21 09:45:30 +0900 Merge remote-tracking branch 'upstream/main'
-d92dc88 2026-11-21 09:41:24 +0900 report.md 작성가이드
- .../basics/06_dungeon_퀴즈_REPORT_작성가이드.md    | 130 +++++++++++++++++++++
- .../mvc/basics/06_dungeon_퀴즈_REPORT_템플릿.md    |  58 +++++++++
+commit a884009a8ffd0ea8f6ce4c1be0e8b676566c8540
+Merge: d7dfa28 d92dc88
+Author: acy <skata567@naver.com>
+Date:   2026-11-21 09:45:30 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit d92dc883d26ed84b7ebe356dfc7cd3a0bd7128e3
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-21 09:41:24 +0900
+
+    report.md 작성가이드
+
+ ...204\261\352\260\200\354\235\264\353\223\234.md" | 130 +++++++++++++++++++++
+ ...REPORT_\355\205\234\355\224\214\353\246\277.md" |  58 +++++++++
  2 files changed, 188 insertions(+)
 
-d7dfa28 2026-11-14 17:38:01 +0900 week04
+commit d7dfa2893d839fe2c0e50818fae47b9e2d8d9339
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-14 17:38:01 +0900
+
+    week04
+
  ACY/week04/starter/conf.lua                        |  10 +
  ACY/week04/starter/controllers/InputController.lua |  70 +++++++
  ACY/week04/starter/main.lua                        |  54 ++++++
@@ -671,7 +1081,12 @@ d7dfa28 2026-11-14 17:38:01 +0900 week04
  ACY/week04/starter/views/PlayerView.lua            |  15 ++
  15 files changed, 753 insertions(+)
 
-a3c8573 2026-11-14 15:46:25 +0900 게임모델
+commit a3c8573a9ae5cd85cfc930677e8401918ca18f75
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-14 15:46:25 +0900
+
+    게임모델
+
  ACY/Week03/starter/BossModel.lua   |  73 +++++++++
  ACY/Week03/starter/BulletModel.lua |  62 +++++++
  ACY/Week03/starter/EnemyModel.lua  |  28 ++++
@@ -683,12 +1098,22 @@ a3c8573 2026-11-14 15:46:25 +0900 게임모델
  ACY/Week03/starter/rng.lua         |  37 +++++
  9 files changed, 810 insertions(+)
 
-458a471 2026-11-07 17:47:22 +0900 과제 작성
- ACY/06_dungeon/test/dungeon_test.lua    | 255 ++++++++++++++++++++++++++++++++
- ACY/06_dungeon/test/안찬영2025391016.md |  44 ++++++
+commit 458a4717c0ad45ad43e2b7e3d90e35ccbc97103d
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-07 17:47:22 +0900
+
+    과제 작성
+
+ ACY/06_dungeon/test/dungeon_test.lua               | 255 +++++++++++++++++++++
+ ...4\225\210\354\260\254\354\230\2012025391016.md" |  44 ++++
  2 files changed, 299 insertions(+)
 
-af96325 2026-11-07 17:24:32 +0900 던전 연습문제
+commit af96325ad2c1a68fd66f8b80df4e7f2123920615
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-11-07 17:24:32 +0900
+
+    던전 연습문제
+
  ACY/06_dungeon/README.md                           | 147 ++++++++++++++
  ACY/06_dungeon/controllers/battle_controller.lua   |  22 +++
  ACY/06_dungeon/controllers/end_controller.lua      |  15 ++
@@ -719,53 +1144,119 @@ af96325 2026-11-07 17:24:32 +0900 던전 연습문제
  ACY/06_dungeon/views/widgets.lua                   |  14 ++
  28 files changed, 1190 insertions(+)
 
-5990699 2026-11-07 12:11:09 +0900 Merge remote-tracking branch 'upstream/main'
-3eb0588 2026-11-07 12:04:20 +0900 중복 코드 정리
+commit 59906997d55e2c440385c3c2707dee9337a39d3a
+Merge: 3eb0588 c421a02
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 12:11:09 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit 3eb058857135563f0b512eed0653c8edfe3217b2
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 12:04:20 +0900
+
+    중복 코드 정리
+
  ACY/galaga/main.lua | 71 +++++++++++++++++++++++++----------------------------
  1 file changed, 34 insertions(+), 37 deletions(-)
 
-3de572f 2026-11-07 12:00:57 +0900 처치했을때만 피격 이펙트 나오도록 수정
+commit 3de572f87fcf64080f7249e3a07f753f3d4c8448
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 12:00:57 +0900
+
+    처치했을때만 피격 이펙트 나오도록 수정
+
  ACY/galaga/main.lua | 20 ++++----------------
  1 file changed, 4 insertions(+), 16 deletions(-)
 
-c421a02 2026-11-07 10:49:15 +0900 week02 galaga_steps 9/9 기능 추가: 유도 미사일 [H*]
+commit c421a0214369f8cd6b3bb9b0fad5edc74e3c49e7
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:15 +0900
+
+    week02 galaga_steps 9/9 기능 추가: 유도 미사일 [H*]
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 71 +++++++++++++++++++---
  1 file changed, 64 insertions(+), 7 deletions(-)
 
-b72a2a8 2026-11-07 10:49:15 +0900 week02 galaga_steps 8/9 기능 추가: 보스 탄막 [B*]
+commit b72a2a86d2bff666f6f87e52d4c3d6a0fe534ef9
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:15 +0900
+
+    week02 galaga_steps 8/9 기능 추가: 보스 탄막 [B*]
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 100 +++++++++++++++++++--
  1 file changed, 93 insertions(+), 7 deletions(-)
 
-2c874b3 2026-11-07 10:49:15 +0900 week02 galaga_steps 7/9 HUD(점수/라이프) + 게임오버/재시작
+commit 2c874b3d1dab36366c5c9779514033932a4332f5
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:15 +0900
+
+    week02 galaga_steps 7/9 HUD(점수/라이프) + 게임오버/재시작
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 18 ++++++++++++++++++
  1 file changed, 18 insertions(+)
 
-48b070d 2026-11-07 10:49:15 +0900 week02 galaga_steps 6/9 연출: 파괴 파티클, 화면 번쩍임(flash), 피격 시 화면 흔들림(shake)
+commit 48b070d746a6802e7dc8ca4fa7ee4035c06c8c50
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:15 +0900
+
+    week02 galaga_steps 6/9 연출: 파괴 파티클, 화면 번쩍임(flash), 피격 시 화면 흔들림(shake)
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 66 +++++++++++++++++++++-
  1 file changed, 65 insertions(+), 1 deletion(-)
 
-571a6ee 2026-11-07 10:49:14 +0900 week02 galaga_steps 5/9 충돌: 내 총알x적(점수+파괴), 적 총알x플레이어(라이프 감소)
+commit 571a6eef31f92d0dde1dac632f2a44d87edb314d
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:14 +0900
+
+    week02 galaga_steps 5/9 충돌: 내 총알x적(점수+파괴), 적 총알x플레이어(라이프 감소)
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 42 ++++++++++++++++++++++
  1 file changed, 42 insertions(+)
 
-5f7794f 2026-11-07 10:49:14 +0900 week02 galaga_steps 4/9 적 랜덤 발사 + 적 총알 아래로 이동
+commit 5f7794f98994848f9ddeebae4134996e626daca7
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:14 +0900
+
+    week02 galaga_steps 4/9 적 랜덤 발사 + 적 총알 아래로 이동
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 37 ++++++++++++++++++++++
  1 file changed, 37 insertions(+)
 
-807626e 2026-11-07 10:49:14 +0900 week02 galaga_steps 3/9 적 편대(그리드) 생성 + 좌우 이동 + 끝에서 한 칸 하강
+commit 807626e9b8e13ea5a789f3bc6feebe55a666c030
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:14 +0900
+
+    week02 galaga_steps 3/9 적 편대(그리드) 생성 + 좌우 이동 + 끝에서 한 칸 하강
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 47 ++++++++++++++++++++++
  1 file changed, 47 insertions(+)
 
-80067d9 2026-11-07 10:49:14 +0900 week02 galaga_steps 2/9 Space 발사(쿨다운) + 총알 위로 이동
+commit 80067d91b11af8d7d410a2f29febbb2930500501
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:14 +0900
+
+    week02 galaga_steps 2/9 Space 발사(쿨다운) + 총알 위로 이동
+
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 26 +++++++++++++++++++++-
  1 file changed, 25 insertions(+), 1 deletion(-)
 
-4fab5ff 2026-11-07 10:49:14 +0900 week02 galaga_steps 1/9 플레이어 사각형 + 좌우 이동 + 화면 경계 클램프
+commit 4fab5ff328321fcf7d71096e58e7d374a8394651
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:49:14 +0900
+
+    week02 galaga_steps 1/9 플레이어 사각형 + 좌우 이동 + 화면 경계 클램프
+
  lua_tuto/mvc/week02/examples/galaga_steps/conf.lua | 10 +++++
  lua_tuto/mvc/week02/examples/galaga_steps/main.lua | 48 ++++++++++++++++++++++
  2 files changed, 58 insertions(+)
 
-3b0ee0c 2026-11-07 10:42:15 +0900 added week08_more
+commit 3b0ee0c1754cad575893044ddbce3c60629f30e4
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-07 10:42:15 +0900
+
+    added week08_more
+
  lua_tuto/mvc/week07/README.md                      |    4 +
  lua_tuto/mvc/week08_more/README.md                 | 1044 ++++++++++++++++++++
  .../mvc/week08_more/examples/catch_ecs/class.lua   |   25 +
@@ -837,52 +1328,113 @@ b72a2a8 2026-11-07 10:49:15 +0900 week02 galaga_steps 8/9 기능 추가: 보스 
  .../mvc/week08_more/examples/tests/tea_test.lua    |  102 ++
  69 files changed, 4332 insertions(+)
 
-7d1ad9a 2026-11-07 10:24:27 +0900 유도탄 추가
+commit 7d1ad9acb0c080f535d60927ce9f89a94da97586
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 10:24:27 +0900
+
+    유도탄 추가
+
  ACY/galaga/main.lua | 209 +++++++++++++++++++++++++++++++++++++++-------------
  1 file changed, 157 insertions(+), 52 deletions(-)
 
-e4252f0 2026-11-07 10:15:42 +0900 feat(galaga): 과제 B - 보스 탄막(Bullet Pattern) 및 보스전 구현
+commit e4252f0657502ac4ffd8191de13744509a7bc5dc
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 10:15:42 +0900
+
+    feat(galaga): 과제 B - 보스 탄막(Bullet Pattern) 및 보스전 구현
+
  ACY/galaga/main.lua | 179 ++++++++++++++++++++++++++++++++++++++++------------
  1 file changed, 139 insertions(+), 40 deletions(-)
 
-1db70ca 2026-11-07 09:31:52 +0900 feat(galaga): 7. HUD(점수/라이프 아이콘) + 게임오버 오버레이/재시작(resetGame)
+commit 1db70ca8da5dc6ba8108902cc82a0cbbd116c0c4
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:31:52 +0900
+
+    feat(galaga): 7. HUD(점수/라이프 아이콘) + 게임오버 오버레이/재시작(resetGame)
+
  ACY/galaga/main.lua | 122 +++++++++++++++++++++++++++++++---------------------
  1 file changed, 73 insertions(+), 49 deletions(-)
 
-a05fbbd 2026-11-07 09:31:13 +0900 화면비율
+commit a05fbbddd8bd27d711009878d018fbcec6dc23b7
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:31:13 +0900
+
+    화면비율
+
  ACY/galaga/conf.lua | 11 +++++++++++
  ACY/galaga/main.lua | 55 ++++++++++++++++++-----------------------------------
  2 files changed, 30 insertions(+), 36 deletions(-)
 
-a7822eb 2026-11-07 09:27:00 +0900 feat(galaga): 6. 연출 (파괴 파티클, flash 번쩍임, 피격 shake 흔들림)
+commit a7822eb21f93c478141be61e141e2274bad789ae
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:27:00 +0900
+
+    feat(galaga): 6. 연출 (파괴 파티클, flash 번쩍임, 피격 shake 흔들림)
+
  ACY/galaga/main.lua | 88 ++++++++++++++++++++++++++++++++++++++++++++++++-----
  1 file changed, 80 insertions(+), 8 deletions(-)
 
-48b26bf 2026-11-07 09:25:53 +0900 feat(galaga): 5. 충돌 판정 (내 총알x적 파괴/점수, 적 총알x플레이어 라이프 감소)
+commit 48b26bfbab7c737a34e691ef230969aff15390b0
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:25:53 +0900
+
+    feat(galaga): 5. 충돌 판정 (내 총알x적 파괴/점수, 적 총알x플레이어 라이프 감소)
+
  ACY/galaga/main.lua | 74 ++++++++++++++++++++++++++++++++++++++++++++++++++---
  1 file changed, 70 insertions(+), 4 deletions(-)
 
-b29d419 2026-11-07 09:25:38 +0900 feat(galaga): 4. 적 랜덤 발사 + 적 총알 아래로 이동 (T1 측정 시점)
+commit b29d41997c0f1d0442b3c9b979d797f9c90cafd1
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:25:38 +0900
+
+    feat(galaga): 4. 적 랜덤 발사 + 적 총알 아래로 이동 (T1 측정 시점)
+
  ACY/galaga/main.lua | 55 +++++++++++++++++++++++++++++++++++++++++++++++++----
  1 file changed, 51 insertions(+), 4 deletions(-)
 
-1436ba8 2026-11-07 09:25:25 +0900 feat(galaga): 3. 적 편대(그리드) 생성 + 좌우 이동 + 끝에서 한 칸 하강
+commit 1436ba850353e45186a94c1b9787c052c86794fd
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:25:25 +0900
+
+    feat(galaga): 3. 적 편대(그리드) 생성 + 좌우 이동 + 끝에서 한 칸 하강
+
  ACY/galaga/main.lua | 68 +++++++++++++++++++++++++++++++++++++++++++++++------
  1 file changed, 61 insertions(+), 7 deletions(-)
 
-76ba0a3 2026-11-07 09:25:15 +0900 feat(galaga): 2. Space 발사(쿨다운) + 총알 위로 이동
+commit 76ba0a305d93c1e79a93baaa59e31af29d207afe
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:25:15 +0900
+
+    feat(galaga): 2. Space 발사(쿨다운) + 총알 위로 이동
+
  ACY/galaga/main.lua | 39 +++++++++++++++++++++++++++++++++++++--
  1 file changed, 37 insertions(+), 2 deletions(-)
 
-6a11e0d 2026-11-07 09:25:07 +0900 feat(galaga): 1. 플레이어 사각형 + 좌우 이동 + 화면 경계 클램프
+commit 6a11e0dc85450b0dfe753500b35e14540af310ca
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:25:07 +0900
+
+    feat(galaga): 1. 플레이어 사각형 + 좌우 이동 + 화면 경계 클램프
+
  ACY/galaga/conf.lua |  0
  ACY/galaga/main.lua | 50 ++++++++++++++++++++++++++++++++++++++++++++++++++
  2 files changed, 50 insertions(+)
 
-9a370e4 2026-11-07 09:11:00 +0900 Merge remote-tracking branch 'upstream/main'
-cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
+commit 9a370e4600cd59055fddd0cfcb57dea6f8a16146
+Merge: e56dad4 cc1bce1
+Author: acy <skata567@naver.com>
+Date:   2026-11-07 09:11:00 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit cc1bce17e4906e61f1627589ecf5795abb0bb215
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-11-03 07:47:12 +0900
+
+    updated mvc
+
  lua_tuto/README.md                                 |   1 +
- lua_tuto/mvc/7주_MVC_아키텍처_집중_학습계획.md     | 103 ++---
+ ...225\231\354\212\265\352\263\204\355\232\215.md" | 103 ++---
  .../mvc/basics/01_counter/counter_controller.lua   |  36 ++
  lua_tuto/mvc/basics/01_counter/counter_model.lua   |  36 ++
  lua_tuto/mvc/basics/01_counter/counter_view.lua    |  20 +
@@ -933,8 +1485,8 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  lua_tuto/mvc/basics/tests/mvc_basics_test.lua      | 205 ++++++++++
  lua_tuto/mvc/week02/README.md                      |  54 ++-
  .../mvc/week02/examples/monolith_pain_template.md  |  23 ++
- lua_tuto/mvc/week02/강사노트.md                    |  44 ++
- lua_tuto/mvc/week02/번짐_분석_완성본.md            |  12 +-
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  44 ++
+ ...04\235_\354\231\204\354\204\261\353\263\270.md" |  12 +-
  lua_tuto/mvc/week03/README.md                      | 219 +++++++---
  lua_tuto/mvc/week03/examples/models/GameModel.lua  |  20 +-
  .../mvc/week03/examples/starter/BulletModel.lua    |  35 ++
@@ -946,7 +1498,7 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  .../mvc/week03/examples/tests/decoupling_check.lua |  33 +-
  lua_tuto/mvc/week03/examples/tests/model_test.lua  | 180 +++++++--
  lua_tuto/mvc/week03/examples/tests/simulate.lua    |  94 +++++
- lua_tuto/mvc/week03/강사노트.md                    |  61 +++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  61 +++
  lua_tuto/mvc/week04/README.md                      | 326 +++++++++++++++
  lua_tuto/mvc/week04/examples/galaga_mvc/conf.lua   |  10 +
  .../galaga_mvc/controllers/InputController.lua     |  66 +++
@@ -1002,7 +1554,7 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  .../mvc/week04/examples/tests/integration_test.lua | 111 +++++
  lua_tuto/mvc/week04/examples/tests/layer_check.lua |  84 ++++
  lua_tuto/mvc/week04/examples/tests/view_test.lua   | 127 ++++++
- lua_tuto/mvc/week04/강사노트.md                    |  79 ++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  79 ++++
  lua_tuto/mvc/week05/README.md                      | 359 +++++++++++++++++
  .../mvc/week05/examples/galaga_states/conf.lua     |  10 +
  .../galaga_states/controllers/InputController.lua  |  51 +++
@@ -1065,7 +1617,7 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  lua_tuto/mvc/week05/examples/tests/layer_check.lua |  90 +++++
  lua_tuto/mvc/week05/examples/tests/phase_test.lua  | 152 +++++++
  lua_tuto/mvc/week05/examples/tests/scene_test.lua  | 239 +++++++++++
- lua_tuto/mvc/week05/강사노트.md                    |  94 +++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  94 +++++
  lua_tuto/mvc/week06/README.md                      | 448 +++++++++++++++++++++
  .../mvc/week06/examples/galaga_replay/conf.lua     |  10 +
  .../galaga_replay/controllers/InputController.lua  |  51 +++
@@ -1162,10 +1714,10 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  lua_tuto/mvc/week06/examples/tests/layer_check.lua | 113 ++++++
  .../mvc/week06/examples/tests/reducer_test.lua     | 197 +++++++++
  lua_tuto/mvc/week06/examples/tests/replay_test.lua | 156 +++++++
- lua_tuto/mvc/week06/강사노트.md                    | 107 +++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" | 107 +++++
  lua_tuto/mvc/week07/README.md                      | 390 ++++++++++++++++++
- .../adr/ADR-000-예시-리플레이-규칙-버전.md         |  36 ++
- lua_tuto/mvc/week07/examples/adr/ADR-템플릿.md     |  33 ++
+ ...67\234\354\271\231-\353\262\204\354\240\204.md" |  36 ++
+ .../ADR-\355\205\234\355\224\214\353\246\277.md"   |  33 ++
  lua_tuto/mvc/week07/examples/galaga_final/conf.lua |  11 +
  .../galaga_final/controllers/InputController.lua   |  51 +++
  .../galaga_final/controllers/InputRecorder.lua     |  55 +++
@@ -1242,11 +1794,22 @@ cc1bce1 2026-11-03 07:47:12 +0900 updated mvc
  lua_tuto/mvc/week07/examples/tests/run_all.lua     |  43 ++
  lua_tuto/mvc/week07/examples/tests/scene_test.lua  | 239 +++++++++++
  lua_tuto/mvc/week07/examples/tests/view_test.lua   | 127 ++++++
- lua_tuto/mvc/week07/강사노트.md                    |  98 +++++
+ ...260\225\354\202\254\353\205\270\355\212\270.md" |  98 +++++
  362 files changed, 22078 insertions(+), 160 deletions(-)
 
-e56dad4 2026-10-31 17:07:26 +0900 Merge remote-tracking branch 'upstream/main'
-690b96c 2026-10-31 16:39:47 +0900 12
+commit e56dad4673e7e97fa4b61d4b5a3ea8c97e5c9ced
+Merge: 690b96c 0774d5a
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-10-31 17:07:26 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit 690b96c54c289c6e927589f5522da7b042647eca
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-10-31 16:39:47 +0900
+
+    12
+
  ACY/oop/Animal.lua      |  37 +++++++++++++++
  ACY/oop/Bird.lua        |  17 +++++++
  ACY/oop/Cat.lua         |  26 +++++++++++
@@ -1259,16 +1822,37 @@ e56dad4 2026-10-31 17:07:26 +0900 Merge remote-tracking branch 'upstream/main'
  love-11.5-win64/lua.exe | Bin 0 -> 130560 bytes
  10 files changed, 341 insertions(+)
 
-0774d5a 2026-10-31 16:38:06 +0900 Update tst.lua
+commit 0774d5ab82b22ccaf36bfc4f4f1c1736f74e2c79
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-31 16:38:06 +0900
+
+    Update tst.lua
+
  lua_tuto/mvc/week01/examples/oop/tst.lua | 12 +++++++++---
  1 file changed, 9 insertions(+), 3 deletions(-)
 
-5175237 2026-10-31 16:35:09 +0900 Update tst.lua
+commit 5175237833d6c85208c5bed2bdbe16bd3256942f
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-31 16:35:09 +0900
+
+    Update tst.lua
+
  lua_tuto/mvc/week01/examples/oop/tst.lua | 6 ++++++
  1 file changed, 6 insertions(+)
 
-b44ed2d 2026-10-31 16:25:39 +0900 Merge remote-tracking branch 'upstream/main'
-b10a3dc 2026-10-31 16:25:36 +0900 updated oop
+commit b44ed2dfc6fd56bbc2b3639101f53cb331fe46f2
+Merge: 2f9ddf9 91ba3ad
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-10-31 16:25:39 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit b10a3dc0ede0f4a5f57257c4ba7f2a1103c9d4f7
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-31 16:25:36 +0900
+
+    updated oop
+
  lua_tuto/mvc/week01/examples/oop/Bird.lua    | 22 ++++++++++++++++
  lua_tuto/mvc/week01/examples/oop/Cat.lua     | 39 ++++++++++++++++++++++++++++
  lua_tuto/mvc/week01/examples/oop/Dog.lua     | 33 +++++++++++++++++++++++
@@ -1278,12 +1862,28 @@ b10a3dc 2026-10-31 16:25:36 +0900 updated oop
  lua_tuto/mvc/week01/examples/oop/Penguin.lua | 33 +++++++++++++++++++++++
  7 files changed, 171 insertions(+)
 
-91ba3ad 2026-10-31 16:24:10 +0900 Update tst.lua
+commit 91ba3ad1f3530bd896dbfe6e1de3d3949b8f6d65
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-31 16:24:10 +0900
+
+    Update tst.lua
+
  lua_tuto/mvc/week01/examples/oop/tst.lua | 22 +++++++++++-----------
  1 file changed, 11 insertions(+), 11 deletions(-)
 
-2f9ddf9 2026-10-31 16:05:30 +0900 Merge remote-tracking branch 'upstream/main'
-e0da713 2026-10-31 16:04:47 +0900 1
+commit 2f9ddf916250a80b92f2b2da872ac523d96ec5ee
+Merge: e0da713 34d8573
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-10-31 16:05:30 +0900
+
+    Merge remote-tracking branch 'upstream/main'
+
+commit e0da7132c9ccb6484839fe541b76d274d9820eea
+Author: acy <talonflame0731@gmail.com>
+Date:   2026-10-31 16:04:47 +0900
+
+    1
+
  ACY/pong/class.lua   |  31 ++++++
  ACY/pong/conf.lua    |  12 +++
  ACY/pong/main.lua    | 263 +++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -1295,7 +1895,12 @@ e0da713 2026-10-31 16:04:47 +0900 1
  ACY/pong2/paddle.lua |  44 +++++++++
  9 files changed, 617 insertions(+)
 
-34d8573 2026-10-31 16:04:07 +0900 added oop
+commit 34d8573d2574b6dd9464aff27de8e5b29b9ac848
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-31 16:04:07 +0900
+
+    added oop
+
  lua_tuto/mvc/week01/examples/oop/Animal.lua  |  36 +++++++++
  lua_tuto/mvc/week01/examples/oop/Bird.lua    |   0
  lua_tuto/mvc/week01/examples/oop/Cat.lua     |   0
@@ -1307,9 +1912,14 @@ e0da713 2026-10-31 16:04:47 +0900 1
  lua_tuto/mvc/week01/examples/oop/tst.lua     | 107 +++++++++++++++++++++++++++
  9 files changed, 163 insertions(+)
 
-9fa309e 2026-10-17 09:33:45 +0900 mvc added
+commit 9fa309e87511658f3cd5c89935a7e71028ce9419
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-17 09:33:45 +0900
+
+    mvc added
+
  .../design_patterns/behavioral/visitor/README.md   |  72 ++++
- lua_tuto/mvc/7주_MVC_아키텍처_집중_학습계획.md     | 186 +++++++++
+ ...225\231\354\212\265\352\263\204\355\232\215.md" | 186 +++++++++
  lua_tuto/mvc/week01/README.md                      | 223 +++++++++++
  lua_tuto/mvc/week01/examples/01_class_demo.lua     |  33 ++
  .../mvc/week01/examples/02_fixed_timestep_demo.lua |  57 +++
@@ -1325,7 +1935,7 @@ e0da713 2026-10-31 16:04:47 +0900 1
  .../week02/examples/galaga_monolith_full/conf.lua  |  10 +
  .../week02/examples/galaga_monolith_full/main.lua  | 418 +++++++++++++++++++++
  .../mvc/week02/examples/monolith_pain_template.md  |  47 +++
- lua_tuto/mvc/week02/번짐_분석_완성본.md            | 100 +++++
+ ...04\235_\354\231\204\354\204\261\353\263\270.md" | 100 +++++
  lua_tuto/mvc/week03/README.md                      | 261 +++++++++++++
  .../mvc/week03/examples/models/BulletModel.lua     |  38 ++
  lua_tuto/mvc/week03/examples/models/EnemyModel.lua |  28 ++
@@ -1337,12 +1947,22 @@ e0da713 2026-10-31 16:04:47 +0900 1
  lua_tuto/mvc/week03/examples/tests/model_test.lua  |  87 +++++
  27 files changed, 2611 insertions(+)
 
-f776272 2026-10-10 10:42:16 +0900 design pattern quiz
- .../assignments/연습_패턴찾기_문제.md              | 201 +++++++++++++++++++++
- .../assignments/퀴즈_언제어떤패턴.md               | 101 +++++++++++
+commit f776272f9846d4010ee2905de35b82987657f206
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-10 10:42:16 +0900
+
+    design pattern quiz
+
+ ...60\276\352\270\260_\353\254\270\354\240\234.md" | 201 +++++++++++++++++++++
+ ...226\264\353\226\244\355\214\250\355\204\264.md" | 101 +++++++++++
  2 files changed, 302 insertions(+)
 
-5118652 2026-10-03 12:18:47 +0900 updated ~ visitor
+commit 51186529208b1a8b19129d1c96f002670021e2a4
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-10-03 12:18:47 +0900
+
+    updated ~ visitor
+
  .../behavioral/command/example_03.lua              |  2 +
  .../behavioral/command/example_04.lua              |  2 +
  .../behavioral/command/example_05.lua              |  1 +
@@ -1356,7 +1976,12 @@ f776272 2026-10-10 10:42:16 +0900 design pattern quiz
  .../creational/singleton/example_03.lua            |  8 +-
  11 files changed, 143 insertions(+), 32 deletions(-)
 
-bbf82a9 2026-09-19 11:28:58 +0900 udpated ~ flyweight
+commit bbf82a941fab316427c89b0a32af4a3038b6f384
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-19 11:28:58 +0900
+
+    udpated ~ flyweight
+
  .../behavioral/chain_of_responsibility/README.md   | 58 ++++++++++++++++++++
  .../chain_of_responsibility/example_01.lua         |  1 +
  .../chain_of_responsibility/example_05.lua         |  1 +
@@ -1382,7 +2007,12 @@ bbf82a9 2026-09-19 11:28:58 +0900 udpated ~ flyweight
  .../structural/proxy/example_04.lua                | 13 +++--
  23 files changed, 622 insertions(+), 64 deletions(-)
 
-00fabc7 2026-09-19 10:53:05 +0900 added senarios
+commit 00fabc70dde4cbbc595cbb2a09d14c89e76ddd18
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-19 10:53:05 +0900
+
+    added senarios
+
  .../design_patterns/behavioral/chain_of_responsibility/README.md | 9 +++++++++
  lua_tuto/design_patterns/behavioral/command/README.md            | 9 +++++++++
  lua_tuto/design_patterns/behavioral/iterator/README.md           | 9 +++++++++
@@ -1407,7 +2037,12 @@ bbf82a9 2026-09-19 11:28:58 +0900 udpated ~ flyweight
  lua_tuto/design_patterns/structural/proxy/README.md              | 9 +++++++++
  22 files changed, 198 insertions(+)
 
-2673c84 2026-09-19 10:43:15 +0900 updated patterns
+commit 2673c846361752a36674d86c63ba61c491981b3a
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-19 10:43:15 +0900
+
+    updated patterns
+
  .../design_patterns/behavioral/command/README.md   | 45 ++++++++++++++++
  .../behavioral/command/example_02.lua              |  2 +
  .../design_patterns/structural/adapter/README.md   | 42 +++++++++++++--
@@ -1424,7 +2059,12 @@ bbf82a9 2026-09-19 11:28:58 +0900 udpated ~ flyweight
  .../structural/facade/example_05.lua               |  3 +-
  14 files changed, 274 insertions(+), 27 deletions(-)
 
-f031986 2026-09-19 09:12:26 +0900 updated docs
+commit f03198687d1abaa65c899b9fac20efff34f94af0
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-19 09:12:26 +0900
+
+    updated docs
+
  .vscode/settings.json                              | 10 ++++-
  lua_tuto/07_tables_advanced.md                     |  9 ++++
  .../design_patterns/behavioral/observer/README.md  | 26 ++++++++++-
@@ -1440,11 +2080,21 @@ f031986 2026-09-19 09:12:26 +0900 updated docs
  tst.lua                                            |  5 ++-
  13 files changed, 303 insertions(+), 20 deletions(-)
 
-00b54e5 2026-09-05 17:36:42 +0900 Create 04_strings_find_match_gmatch_answers.md
+commit 00b54e5268412827bdf78770688ad525da85e4fc
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-05 17:36:42 +0900
+
+    Create 04_strings_find_match_gmatch_answers.md
+
  lua_tuto/04_strings_find_match_gmatch_answers.md | 704 +++++++++++++++++++++++
  1 file changed, 704 insertions(+)
 
-fdacaf9 2026-09-05 17:05:28 +0900 added design pattern
+commit fdacaf9560a51363e981457da317206749f70995
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-05 17:05:28 +0900
+
+    added design pattern
+
  lua_tuto/design_patterns/README.md                 |  83 +++++
  lua_tuto/design_patterns/STUDY_GUIDE.md            | 385 +++++++++++++++++++++
  .../behavioral/chain_of_responsibility/README.md   |  60 ++++
@@ -1581,29 +2231,59 @@ fdacaf9 2026-09-05 17:05:28 +0900 added design pattern
  .../structural/proxy/example_05.lua                |  11 +
  134 files changed, 3729 insertions(+)
 
-9391322 2026-09-05 17:05:04 +0900 updated
+commit 93913229afcb5bfc29a84de6e3d5984e69e1f2aa
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-05 17:05:04 +0900
+
+    updated
+
  lua_tuto/05_functions.md       |  43 ++++++++++-
  lua_tuto/07_tables_advanced.md | 158 +++++++++++++++++++++++++++++++++++++++--
  2 files changed, 193 insertions(+), 8 deletions(-)
 
-9c500f6 2026-09-05 15:19:09 +0900 string training hint
+commit 9c500f637b93509b3a72891b1e45ca351c48eb6f
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-05 15:19:09 +0900
+
+    string training hint
+
  lua_tuto/04_strings_find_match_gmatch_hints.md | 134 +++++++++++++++++++++++++
  1 file changed, 134 insertions(+)
 
-ca71980 2026-09-05 14:43:51 +0900 string training
+commit ca71980b97b3ca6fe7ada5a8009ed2362e5c7168
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-09-05 14:43:51 +0900
+
+    string training
+
  lua_tuto/04_strings_find_match_gmatch_data.md | 135 ++++++++++++++++++++++++++
  1 file changed, 135 insertions(+)
 
-1bd889a 2026-08-29 10:36:14 +0900 Update 00_lua_dev_env.md
+commit 1bd889a25dcc7c0dd9fd34597fee33ea03ad681b
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-08-29 10:36:14 +0900
+
+    Update 00_lua_dev_env.md
+
  lua_tuto/00_lua_dev_env.md | 22 ++++++++++++++++++++++
  1 file changed, 22 insertions(+)
 
-aa6481a 2026-08-29 10:16:02 +0900 lua 개발환경 셋팅
+commit aa6481ae0dd6e2741630aa45fbe3e42ee4a497c0
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-08-29 10:16:02 +0900
+
+    lua 개발환경 셋팅
+
  lua_tuto/00_lua_dev_env.md | 188 +++++++++++++++++++++++++++++++++++++++++++++
  lua_tuto/README.md         |   6 ++
  2 files changed, 194 insertions(+)
 
-3195514 2026-08-29 09:43:07 +0900 added love2d tuto
+commit 3195514df8ff26d965a21463eab9ed332ead75ea
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-08-29 09:43:07 +0900
+
+    added love2d tuto
+
  .DS_Store                       | Bin 10244 -> 10244 bytes
  love2d_tuto/01_setup.md         | 135 +++++++++++++
  love2d_tuto/02_game_loop.md     | 201 +++++++++++++++++++
@@ -1636,17 +2316,63 @@ aa6481a 2026-08-29 10:16:02 +0900 lua 개발환경 셋팅
  tst.lua                         |  61 +-----
  30 files changed, 6256 insertions(+), 99 deletions(-)
 
-1bcbe08 2026-08-03 10:49:44 +0900 Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
-df15e1d 2026-06-29 20:05:33 +0900 Add weekly reading order to README.md
+commit 1bcbe08ea13a9e67cc0e62d77bcc5617c969d271
+Merge: e55927c df15e1d
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-08-03 10:49:44 +0900
+
+    Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
+
+commit df15e1d7511bad8a49c7f7fb38cf0d7b107b22ef
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-29 20:05:33 +0900
+
+    Add weekly reading order to README.md
+
  c_tuto/README.md | 7 +++++++
  1 file changed, 7 insertions(+)
 
-e55927c 2026-06-29 15:15:23 +0900 docs(c_tuto/week10): add endianness and bitfield+endian deep-dive sections
+commit e55927cf5be85243894bd8100a9c0a3cd8595056
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-29 15:15:23 +0900
+
+    docs(c_tuto/week10): add endianness and bitfield+endian deep-dive sections
+    
+    - Little/Big-Endian concept with memory diagrams
+    - Platform table, union-based endian detection code
+    - Network byte order (htons/htonl) and file format endianness
+    - Portable serialization pattern (shift+mask)
+    - Bitfield + Endian interaction: why it's implementation-defined
+    - IPv4 header example showing LE vs BE bitfield layout difference
+    - Linux kernel's #if __LITTLE_ENDIAN_BITFIELD solution
+    - Verification code and practical rules table
+
  c_tuto/week10/lesson.md | 372 ++++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 372 insertions(+)
 
-0c02125 2026-06-29 13:41:05 +0900 Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
-07f961d 2026-06-29 13:40:40 +0900 feat: add C language 16-week course (c_tuto)
+commit 0c0212591191983a2ec99c4e2bacceedc3cda909
+Merge: 07f961d 573f626
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-29 13:41:05 +0900
+
+    Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
+
+commit 07f961db1e8aea39fbd8834999eba3cd3644f677
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-29 13:40:40 +0900
+
+    feat: add C language 16-week course (c_tuto)
+    
+    Self-contained textbook-replacement materials for a non-CS beginner:
+    - 16 weeks × 5 files (lesson, practice, answers, further-more, example)
+    - 82 files, ~8,800 lines total
+    - Korean explanations with English technical terms
+    - Graduated difficulty (★☆☆ to ★★★) exercises with full solutions
+    - Topics: types, pointers, dynamic memory, structs/unions/bitfields,
+      file I/O, preprocessor/macros, modularization, mini-project
+    - Includes custom VS Code agent (c-master-instructor)
+    - Includes vibe-coding discussion guide
+
  .github/agents/c-master-instructor.agent.md |  43 ++
  c_tuto/16week-curriculum.md                 | 621 ++++++++++++++++++++++++++++
  c_tuto/README.md                            |  17 +
@@ -1733,20 +2459,56 @@ e55927c 2026-06-29 15:15:23 +0900 docs(c_tuto/week10): add endianness and bitfie
  docs/ai/vibe-coding-discussion-guide.md     | 117 ++++++
  84 files changed, 9021 insertions(+)
 
-573f626 2026-06-23 01:42:33 +0900 Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
-4317218 2026-06-13 14:31:41 +0900 updated tst.lua
+commit 573f626863e3f13a2d1046b7e6fc045f8ddb3ccb
+Merge: 0ccaedc 4317218
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-23 01:42:33 +0900
+
+    Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
+
+commit 43172184af5010553070a28eebe4dd6dc23b6f08
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-13 14:31:41 +0900
+
+    updated tst.lua
+
  tst.lua | 68 ++++++++++++++++++++++++++++++++++++++++++++++++-----------------
  1 file changed, 50 insertions(+), 18 deletions(-)
 
-e48a291 2026-06-13 14:26:05 +0900 added discussion
+commit e48a291b270dbd1707a4cf2395aed7fdf34c8d9a
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-13 14:26:05 +0900
+
+    added discussion
+
  docs/ai/vibe-coding-final-discussion.md | 47 +++++++++++++++++++++++++++++++++
  1 file changed, 47 insertions(+)
 
-5289e90 2026-06-06 16:54:11 +0900 added discussion for students
+commit 5289e9096743b20c67fc6e247974b28de85c7a49
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 16:54:11 +0900
+
+    added discussion for students
+
  docs/ai/vibe-coding-discussion-student.md | 94 +++++++++++++++++++++++++++++++
  1 file changed, 94 insertions(+)
 
-cbca3c1 2026-06-06 16:18:35 +0900 feat: add 02_tower_defense project (Xeno Tactic style maze-building TD)
+commit cbca3c1ffea4f3f42cf003c22f9f6b82ff0dedc0
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 16:18:35 +0900
+
+    feat: add 02_tower_defense project (Xeno Tactic style maze-building TD)
+    
+    - Open-grid maze building with BFS dynamic pathfinding
+    - 4 tower types: Gun, Slow, Rocket, Anti-Air (3-level upgrades)
+    - 5 enemy types: Normal, Fast, Tank, Flyer (air), Boss
+    - 10 waves, 3 levels, economy system
+    - Path-blocking prevention (canBlock validation)
+    - Flying enemies bypass maze, require Anti-Air towers
+    - Touch/mouse input adapter for mobile
+    - Full test harness suite (37 tests passing)
+    - VS Code task + run.sh/run.bat for execution
+
  .vscode/tasks.json                                 |  15 ++
  02_tower_defense/run.bat                           |  29 +++
  02_tower_defense/run.sh                            |  31 +++
@@ -1776,7 +2538,22 @@ cbca3c1 2026-06-06 16:18:35 +0900 feat: add 02_tower_defense project (Xeno Tacti
  .../worklogs/001_2026-06-06_session.md             |  81 +++++++
  27 files changed, 2655 insertions(+)
 
-1a43f98 2026-06-06 15:15:52 +0900 refactor: 멀티 프로젝트 구조로 전환 (project/ → 01_breakout/)
+commit 1a43f98a8db733f4359aa4ec4a0ae5c443279dbf
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 15:15:52 +0900
+
+    refactor: 멀티 프로젝트 구조로 전환 (project/ → 01_breakout/)
+    
+    - project/ → 01_breakout/ rename
+    - 프로젝트 전용 docs (001~003) → 01_breakout/docs/ 이동
+    - worklogs/ → 01_breakout/worklogs/ 이동
+    - 공유 문서 (docs/ai/) 루트 유지
+    - tasks.json, run.sh, run.bat, 하네스 package.path 경로 갱신
+    - classic/combo_rush 레벨 6 원샷 컨셉 추가
+    - F6 자동 경로 탐색 발사 프리셋 추가
+    - disableLockState 임시 잠금 해제 옵션 추가
+    - 15개 하네스 전부 통과 확인
+
  .DS_Store                                          | Bin 6148 -> 10244 bytes
  .vscode/tasks.json                                 |   4 +-
  .../001_2026-05-30_game-architecture-direction.md  |   0
@@ -1832,26 +2609,57 @@ cbca3c1 2026-06-06 16:18:35 +0900 feat: add 02_tower_defense project (Xeno Tacti
  run.sh                                             |   2 +-
  53 files changed, 358 insertions(+), 23 deletions(-)
 
-6b427dd 2026-06-06 11:54:10 +0900 updated sprite demo
+commit 6b427dd605ac2e80cda1476c3d022f313faecd92
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 11:54:10 +0900
+
+    updated sprite demo
+
  project/src/00_common/spriteDemo.lua | 135 +++++++++++++++++++++++++++++++++++
  project/src/main.lua                 | 110 ++++++----------------------
  2 files changed, 157 insertions(+), 88 deletions(-)
 
-53a5cbe 2026-06-06 11:38:00 +0900 sprite demo
+commit 53a5cbe3827e6084819141ec10c028fb03ce8617
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 11:38:00 +0900
+
+    sprite demo
+
  project/src/main.lua | 94 ++++++++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 94 insertions(+)
 
-de2af11 2026-06-06 11:35:12 +0900 added img
+commit de2af117cd7ae24fe2ed07b82f45fe5b12485ee1
+Author: kday <mksday@gmail.com>
+Date:   2026-06-06 11:35:12 +0900
+
+    added img
+
  project/src/111.jpg | Bin 0 -> 255021 bytes
  1 file changed, 0 insertions(+), 0 deletions(-)
 
-0b8a75e 2026-06-06 10:36:25 +0900 Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
-c7963ea 2026-06-06 10:36:21 +0900 과제 공지
- 공지_게임알고리즘_기말과제_바이브코딩.md   | 130 +++++++++++++++++++++++++++++
- 공지_게임최적화기법_기말과제_바이브코딩.md | 124 +++++++++++++++++++++++++++
+commit 0b8a75e55345c7bfd359e42e6f328974762f4226
+Merge: c7963ea 08e1db8
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 10:36:25 +0900
+
+    Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
+
+commit c7963ea712c24b03afbd764520078700683867a9
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-06-06 10:36:21 +0900
+
+    과제 공지
+
+ ...235\264\353\270\214\354\275\224\353\224\251.md" | 130 +++++++++++++++++++++
+ ...235\264\353\270\214\354\275\224\353\224\251.md" | 124 ++++++++++++++++++++
  2 files changed, 254 insertions(+)
 
-0ccaedc 2026-05-31 10:16:26 +0900 feat: 서브 입력 모드 분리와 조작 UX 개선
+commit 0ccaedc4bde86d6cdd1809fd5a5bbc790856c2fa
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 10:16:26 +0900
+
+    feat: 서브 입력 모드 분리와 조작 UX 개선
+
  project/src/03_game/input/inputAdapter.lua   |  30 +++++-
  project/src/03_game/input/mouseInput.lua     |  59 +++++++++--
  project/src/03_game/input/touchInput.lua     | 104 ++++++++++++++++----
@@ -1861,7 +2669,12 @@ c7963ea 2026-06-06 10:36:21 +0900 과제 공지
  project/tests/touch_input_harness.lua        |  82 ++++++++++++++--
  7 files changed, 430 insertions(+), 48 deletions(-)
 
-08e1db8 2026-05-31 08:01:09 +0900 fix: 모바일 씬 입력과 UI 가이드 보강
+commit 08e1db8217522ab78a7b8ceae2d0921586ebdaa6
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 08:01:09 +0900
+
+    fix: 모바일 씬 입력과 UI 가이드 보강
+
  project/src/01_core/sceneStack.lua                | 14 +++++
  project/src/03_game/progressStore.lua             |  4 ++
  project/src/03_game/scenes/breakoutScene.lua      | 34 +++++++++++
@@ -1874,7 +2687,12 @@ c7963ea 2026-06-06 10:36:21 +0900 과제 공지
  worklogs/002_2026-05-31_session.md                | 35 ++++++++++-
  10 files changed, 260 insertions(+), 3 deletions(-)
 
-07be7cf 2026-05-31 07:55:55 +0900 feat: 진행도 저장과 레벨 메타 UI 추가
+commit 07be7cf41fbc509f90f2b81ef5190e22f73722e8
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 07:55:55 +0900
+
+    feat: 진행도 저장과 레벨 메타 UI 추가
+
  project/src/03_game/progressStore.lua           | 237 ++++++++++++++++++++++++
  project/src/03_game/scenes/breakoutScene.lua    |  35 ++++
  project/src/03_game/scenes/levelSelectScene.lua |  47 ++++-
@@ -1884,7 +2702,12 @@ c7963ea 2026-06-06 10:36:21 +0900 과제 공지
  worklogs/002_2026-05-31_session.md              |  33 +++-
  7 files changed, 472 insertions(+), 4 deletions(-)
 
-b6538ed 2026-05-31 07:38:47 +0900 feat: 레벨 선택과 씬 뒤로가기 흐름 추가
+commit b6538edc0cb4acaa264bb9cc4135cb14db22df93
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 07:38:47 +0900
+
+    feat: 레벨 선택과 씬 뒤로가기 흐름 추가
+
  project/src/03_game/breakout.lua                   |  10 +-
  project/src/03_game/input/inputAdapter.lua         |   2 +-
  project/src/03_game/levels.lua                     |  93 +++++++
@@ -1899,14 +2722,24 @@ b6538ed 2026-05-31 07:38:47 +0900 feat: 레벨 선택과 씬 뒤로가기 흐름
  worklogs/002_2026-05-31_session.md                 |  35 ++-
  12 files changed, 575 insertions(+), 33 deletions(-)
 
-fc1390d 2026-05-31 07:03:56 +0900 feat: 윈도우 고정 타임스텝 적용
+commit fc1390d91227887fb59f86283abf6bd3b084fa32
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 07:03:56 +0900
+
+    feat: 윈도우 고정 타임스텝 적용
+
  project/src/01_core/fixedTimestep.lua | 103 ++++++++++++++++++++++++++++++++++
  project/src/conf.lua                  |   6 +-
  project/src/main.lua                  |  17 +++++-
  worklogs/002_2026-05-31_session.md    |  30 ++++++++++
  4 files changed, 151 insertions(+), 5 deletions(-)
 
-6b39cb7 2026-05-31 00:34:41 +0900 feat(input): mouse serve aim and bounce guide preview
+commit 6b39cb77da395ee4295b8c9281481758ec514f56
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 00:34:41 +0900
+
+    feat(input): mouse serve aim and bounce guide preview
+
  project/src/03_game/breakout.lua           | 112 +++++++++++++++++++++++++++--
  project/src/03_game/input/inputAdapter.lua |  12 ++++
  project/src/03_game/input/mouseInput.lua   |  80 +++++++++++++++++++++
@@ -1916,7 +2749,12 @@ fc1390d 2026-05-31 07:03:56 +0900 feat: 윈도우 고정 타임스텝 적용
  worklogs/001_2026-05-30_session.md         |  31 ++++++++
  7 files changed, 333 insertions(+), 7 deletions(-)
 
-53201a1 2026-05-31 00:20:22 +0900 feat(scene): add title and mode select flow
+commit 53201a11fcec8fa9cc24608ad1735c4519715901
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 00:20:22 +0900
+
+    feat(scene): add title and mode select flow
+
  project/src/03_game/scenes/modeSelectScene.lua | 95 ++++++++++++++++++++++++++
  project/src/03_game/scenes/titleScene.lua      | 50 ++++++++++++++
  project/src/main.lua                           |  8 +--
@@ -1924,14 +2762,24 @@ fc1390d 2026-05-31 07:03:56 +0900 feat: 윈도우 고정 타임스텝 적용
  worklogs/001_2026-05-30_session.md             | 26 +++++++
  5 files changed, 215 insertions(+), 6 deletions(-)
 
-1ee0211 2026-05-31 00:18:12 +0900 feat(levels): add lock-group partial unlock flow
+commit 1ee02116cb6eee9127c27dc96928d9af33e50172
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-31 00:18:12 +0900
+
+    feat(levels): add lock-group partial unlock flow
+
  project/src/03_game/breakout.lua     | 14 +++++++++++---
  project/src/03_game/levels.lua       |  8 +++++---
  project/tests/levels_set_harness.lua | 31 +++++++++++++++++++++++++++++++
  worklogs/001_2026-05-30_session.md   | 36 ++++++++++++++++++++++++++++++++++++
  4 files changed, 83 insertions(+), 6 deletions(-)
 
-313ae06 2026-05-30 22:35:26 +0900 feat(levels): pilot keyhole and risk-core bricks
+commit 313ae063fd350faf5a33a4415c88f7827f06b362
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 22:35:26 +0900
+
+    feat(levels): pilot keyhole and risk-core bricks
+
  project/src/03_game/breakout.lua     | 84 +++++++++++++++++++++++++++++++++++-
  project/src/03_game/levels.lua       |  6 +++
  project/src/03_game/riskLane.lua     | 19 ++++++--
@@ -1940,47 +2788,87 @@ fc1390d 2026-05-31 07:03:56 +0900 feat: 윈도우 고정 타임스텝 적용
  worklogs/001_2026-05-30_session.md   | 34 +++++++++++++++
  6 files changed, 174 insertions(+), 5 deletions(-)
 
-066b299 2026-05-30 21:59:59 +0900 docs(worklog): add release-check snapshot
+commit 066b2992382c1e889b8be46130b0cd06252cfaac
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:59:59 +0900
+
+    docs(worklog): add release-check snapshot
+
  worklogs/001_2026-05-30_session.md | 32 ++++++++++++++++++++++++++++++++
  1 file changed, 32 insertions(+)
 
-343df43 2026-05-30 21:56:15 +0900 test(input): harden keyboard-touch conflict regressions
+commit 343df4350cc2fb3e15972c50f6d0edbb2d2e2dfa
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:56:15 +0900
+
+    test(input): harden keyboard-touch conflict regressions
+
  project/src/03_game/input/inputAdapter.lua | 15 +++++++++------
  project/tests/input_adapter_harness.lua    | 20 ++++++++++++++++++++
  project/tests/touch_follow_harness.lua     |  9 +++++++++
  worklogs/001_2026-05-30_session.md         | 23 +++++++++++++++++++++++
  4 files changed, 61 insertions(+), 6 deletions(-)
 
-e07e410 2026-05-30 21:55:21 +0900 test(risk_lane): add quantitative sequence regressions
+commit e07e4104bf7e8f3ecf09f12a6694e78fbcfd5dbe
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:55:21 +0900
+
+    test(risk_lane): add quantitative sequence regressions
+
  project/tests/risk_lane_harness.lua | 54 +++++++++++++++++++++++++++++++++++++
  worklogs/001_2026-05-30_session.md  | 20 ++++++++++++++
  2 files changed, 74 insertions(+)
 
-74ea279 2026-05-30 21:54:23 +0900 test(combo_rush): strengthen level3 pressure regressions
+commit 74ea279e9ad788a1e8a7bae4818e1a180e67f66e
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:54:23 +0900
+
+    test(combo_rush): strengthen level3 pressure regressions
+
  project/tests/combo_rush_mode_harness.lua |  9 +++++++++
  project/tests/mode_balance_harness.lua    | 10 ++++++++++
  worklogs/001_2026-05-30_session.md        | 22 ++++++++++++++++++++++
  3 files changed, 41 insertions(+)
 
-33bc5dc 2026-05-30 21:52:24 +0900 docs(mobile): add one-pass real-device check card
+commit 33bc5dc70ea9f7d7d479a127bbb3b081f6feadde
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:52:24 +0900
+
+    docs(mobile): add one-pass real-device check card
+
  ..._2026-05-30_mobile-real-device-check-routine.md | 33 ++++++++++++++++++++++
  worklogs/001_2026-05-30_session.md                 | 30 ++++++++++++++++++++
  2 files changed, 63 insertions(+)
 
-1222819 2026-05-30 21:51:11 +0900 feat(combo_rush): split risk consume pulse and sound
+commit 12228199be259d45ef7dd05579ab4c7c9533ea1a
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:51:11 +0900
+
+    feat(combo_rush): split risk consume pulse and sound
+
  project/src/03_game/breakout.lua   | 39 +++++++++++++++++++++++++-------------
  project/src/04_ui/hud.lua          |  4 ++--
  worklogs/001_2026-05-30_session.md | 22 +++++++++++++++++++++
  3 files changed, 50 insertions(+), 15 deletions(-)
 
-c97c5dc 2026-05-30 21:48:01 +0900 feat(combo_rush): strengthen risk lane consume feedback
+commit c97c5dcf515f523a20e0ead87962beb90d77a96b
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:48:01 +0900
+
+    feat(combo_rush): strengthen risk lane consume feedback
+
  project/src/03_game/breakout.lua    | 33 +++++++++++++++++++++++++++++----
  project/src/04_ui/hud.lua           | 10 +++++++++-
  project/tests/risk_lane_harness.lua | 15 +++++++++++++++
  worklogs/001_2026-05-30_session.md  | 35 +++++++++++++++++++++++++++++++++++
  4 files changed, 88 insertions(+), 5 deletions(-)
 
-afebf10 2026-05-30 21:41:48 +0900 balance: tune combo rush level3 late-game pressure
+commit afebf10f26b7e50b4e37fa2f9b92575644497cd0
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:41:48 +0900
+
+    balance: tune combo rush level3 late-game pressure
+
  project/src/03_game/levels.lua            | 18 ++++++++--------
  project/src/03_game/modes/modeBalance.lua |  4 ++--
  project/tests/combo_rush_mode_harness.lua |  5 +++++
@@ -1989,7 +2877,12 @@ afebf10 2026-05-30 21:41:48 +0900 balance: tune combo rush level3 late-game pres
  worklogs/001_2026-05-30_session.md        | 35 +++++++++++++++++++++++++++++++
  6 files changed, 77 insertions(+), 12 deletions(-)
 
-5202e03 2026-05-30 21:36:45 +0900 feat: add risk lane scoring for combo rush
+commit 5202e031b3d3af4fefd9afb4f686f93f9d3d247c
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:36:45 +0900
+
+    feat: add risk lane scoring for combo rush
+
  project/src/03_game/breakout.lua          | 33 ++++++++++++++
  project/src/03_game/modes/modeBalance.lua | 16 +++++++
  project/src/03_game/riskLane.lua          | 72 +++++++++++++++++++++++++++++++
@@ -1999,7 +2892,12 @@ afebf10 2026-05-30 21:41:48 +0900 balance: tune combo rush level3 late-game pres
  worklogs/001_2026-05-30_session.md        | 39 +++++++++++++++++
  7 files changed, 212 insertions(+)
 
-2e9a693 2026-05-30 21:32:45 +0900 feat: tune touch follow parameters and add mobile device check routine
+commit 2e9a693b3ee347029abcc10f0175b4f2769ade2d
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:32:45 +0900
+
+    feat: tune touch follow parameters and add mobile device check routine
+
  ..._2026-05-30_mobile-real-device-check-routine.md | 122 +++++++++++++++++++++
  project/src/03_game/breakout.lua                   |  15 ++-
  project/src/03_game/input/touchFollow.lua          |  40 +++++++
@@ -2009,14 +2907,24 @@ afebf10 2026-05-30 21:41:48 +0900 balance: tune combo rush level3 late-game pres
  worklogs/001_2026-05-30_session.md                 |  56 ++++++++++
  7 files changed, 282 insertions(+), 1 deletion(-)
 
-49df6ed 2026-05-30 21:22:34 +0900 feat: split mode-specific level sets
+commit 49df6ed486f92f4769b7a9e5b300abe767e184c7
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:22:34 +0900
+
+    feat: split mode-specific level sets
+
  project/src/03_game/breakout.lua     |  13 ++-
  project/src/03_game/levels.lua       | 179 ++++++++++++++++++++++++-----------
  project/tests/levels_set_harness.lua |  29 ++++++
  worklogs/001_2026-05-30_session.md   |  31 ++++++
  4 files changed, 194 insertions(+), 58 deletions(-)
 
-431f6c9 2026-05-30 21:16:58 +0900 refactor: separate mode balance data and apply level rules
+commit 431f6c95b48708af51ce90cf1409c5d836004368
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:16:58 +0900
+
+    refactor: separate mode balance data and apply level rules
+
  project/src/03_game/breakout.lua            |  3 ++
  project/src/03_game/modes/classicMode.lua   | 11 ++++++--
  project/src/03_game/modes/comboRushMode.lua | 24 +++++++++++++---
@@ -2027,7 +2935,12 @@ afebf10 2026-05-30 21:41:48 +0900 balance: tune combo rush level3 late-game pres
  worklogs/001_2026-05-30_session.md          | 33 ++++++++++++++++++++++
  8 files changed, 146 insertions(+), 12 deletions(-)
 
-cb46684 2026-05-30 21:09:04 +0900 feat: add runtime mode selection and touch drag control
+commit cb466843c479c7d8e7827c65671822133ad1adda
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:09:04 +0900
+
+    feat: add runtime mode selection and touch drag control
+
  project/src/03_game/breakout.lua           | 25 ++++++++--
  project/src/03_game/breakoutScene.lua      | 16 +++++-
  project/src/03_game/input/inputAdapter.lua |  6 +++
@@ -2041,7 +2954,12 @@ cb46684 2026-05-30 21:09:04 +0900 feat: add runtime mode selection and touch dra
  worklogs/001_2026-05-30_session.md         | 80 ++++++++++++++++++++++++++++++
  11 files changed, 198 insertions(+), 6 deletions(-)
 
-c983490 2026-05-30 21:03:22 +0900 feat: add scene overlays, touch input, and mode scaffolds
+commit c9834908a8ca2704c2b15f5ec83ba7fde9a66f28
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 21:03:22 +0900
+
+    feat: add scene overlays, touch input, and mode scaffolds
+
  project/src/01_core/sceneStack.lua                |  80 +++++++++++
  project/src/03_game/breakout.lua                  |  16 ++-
  project/src/03_game/breakoutScene.lua             |  57 ++++++++
@@ -2061,59 +2979,109 @@ c983490 2026-05-30 21:03:22 +0900 feat: add scene overlays, touch input, and mod
  worklogs/001_2026-05-30_session.md                | 153 ++++++++++++++++++++++
  17 files changed, 812 insertions(+), 22 deletions(-)
 
-ca46b60 2026-05-30 20:32:45 +0900 docs: update governance and append daily worklog
+commit ca46b60667e01cd108c70bf8e9c2f852729c2948
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 20:32:45 +0900
+
+    docs: update governance and append daily worklog
+
  docs/001_2026-05-30_game-architecture-direction.md | 11 +++++++++
  docs/ai/conventions.md                             |  6 +++++
  worklogs/001_2026-05-30_session.md                 | 28 ++++++++++++++++++++++
  3 files changed, 45 insertions(+)
 
-a2a0b2b 2026-05-30 20:32:37 +0900 chore: add game-director agent workflow set
+commit a2a0b2b0dd239a45d48ea08ff8d176bbc70e529c
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 20:32:37 +0900
+
+    chore: add game-director agent workflow set
+
  .github/agents/game-director.agent.md           | 26 +++++++++++++++++
  .github/prompts/game-director-session.prompt.md | 31 ++++++++++++++++++++
  .github/skills/game-direction/SKILL.md          | 39 +++++++++++++++++++++++++
  3 files changed, 96 insertions(+)
 
-489f61a 2026-05-30 20:32:28 +0900 feat: add input adapter and harness validation
+commit 489f61a1cf07d89a98b1a71648312688b27f2745
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 20:32:28 +0900
+
+    feat: add input adapter and harness validation
+
  project/src/03_game/breakout.lua           | 42 +++++++++++++-----------
  project/src/03_game/input/inputAdapter.lua | 49 ++++++++++++++++++++++++++++
  project/src/main.lua                       |  9 +++---
  project/tests/input_adapter_harness.lua    | 51 ++++++++++++++++++++++++++++++
  4 files changed, 128 insertions(+), 23 deletions(-)
 
-b0cd8a2 2026-05-30 18:35:11 +0900 docs: enforce daily single worklog policy and append session
+commit b0cd8a225bbed0f843c8061cdb285b8cc578d906
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:35:11 +0900
+
+    docs: enforce daily single worklog policy and append session
+
  docs/001_2026-05-30_game-architecture-direction.md |  5 ++++
  worklogs/001_2026-05-30_session.md                 | 29 ++++++++++++++++++++++
  2 files changed, 34 insertions(+)
 
-297dac1 2026-05-30 18:35:04 +0900 docs: add breakout direction prompt and design draft
+commit 297dac15c25ccefec256bd04f091940430efe6e1
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:35:04 +0900
+
+    docs: add breakout direction prompt and design draft
+
  .../prompts/breakout-direction-expert.prompt.md    |  68 +++++++++++
  ...-30_breakout-core-values-and-direction-draft.md | 136 +++++++++++++++++++++
  2 files changed, 204 insertions(+)
 
-bbd4ecb 2026-05-30 18:34:58 +0900 feat: add combo scoring MVP with harness test
+commit bbd4ecb3f9da0445ec4e9dd342af4e0c7d2962d3
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:34:58 +0900
+
+    feat: add combo scoring MVP with harness test
+
  project/src/03_game/breakout.lua | 15 ++++++++----
  project/src/03_game/combo.lua    | 52 ++++++++++++++++++++++++++++++++++++++++
  project/src/04_ui/hud.lua        |  7 ++++++
  project/tests/combo_harness.lua  | 46 +++++++++++++++++++++++++++++++++++
  4 files changed, 116 insertions(+), 4 deletions(-)
 
-0c85e64 2026-05-30 18:26:54 +0900 docs: sync test-harness-first policy across AI guides
+commit 0c85e641aae9f2ad019a2023eb0c3c3bafdd546e
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:26:54 +0900
+
+    docs: sync test-harness-first policy across AI guides
+
  docs/ai/ai-usage-guide.md         | 11 +++++++++--
  docs/ai/antigravity-setup.md      |  6 ++++++
  docs/ai/conventions.md            |  1 +
  docs/ai/windsurf-copilot-setup.md |  6 ++++++
  4 files changed, 22 insertions(+), 2 deletions(-)
 
-2bcc667 2026-05-30 18:26:48 +0900 docs: add test-harness-first policy to copilot instructions
+commit 2bcc667ca93d7284661ab883aef8b571514a0315
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:26:48 +0900
+
+    docs: add test-harness-first policy to copilot instructions
+
  .github/copilot-instructions.md | 10 +++++++++-
  1 file changed, 9 insertions(+), 1 deletion(-)
 
-f0bfa24 2026-05-30 18:22:22 +0900 docs: add architecture direction and session worklog
+commit f0bfa242e033d494cdaa678a02d1aa4a2130ea15
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:22:22 +0900
+
+    docs: add architecture direction and session worklog
+
  docs/001_2026-05-30_game-architecture-direction.md | 69 ++++++++++++++++++++++
  worklogs/001_2026-05-30_session.md                 | 63 ++++++++++++++++++++
  2 files changed, 132 insertions(+)
 
-a63e801 2026-05-30 18:22:04 +0900 refactor: portrait gameplay foundation and state cleanup
+commit a63e801a94b005d8f16a44dd86a93c83285c9ce9
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 18:22:04 +0900
+
+    refactor: portrait gameplay foundation and state cleanup
+
  project/src/01_core/virtualResolution.lua | 46 ++++++++++++++++++
  project/src/03_game/breakout.lua          | 79 +++++++++++++++++++++++--------
  project/src/03_game/levels.lua            | 57 ++++++++++++----------
@@ -2121,7 +3089,12 @@ a63e801 2026-05-30 18:22:04 +0900 refactor: portrait gameplay foundation and sta
  project/src/main.lua                      | 16 +++++--
  5 files changed, 155 insertions(+), 51 deletions(-)
 
-168841a 2026-05-30 17:35:52 +0900 added love.app for mac
+commit 168841ace539770e1743ef2b80446eed237a127f
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 17:35:52 +0900
+
+    added love.app for mac
+
  .DS_Store                                          |   Bin 0 -> 6148 bytes
  .github/.DS_Store                                  |   Bin 0 -> 8196 bytes
  .vscode/launch.json                                |    18 +-
@@ -2304,7 +3277,12 @@ a63e801 2026-05-30 18:22:04 +0900 refactor: portrait gameplay foundation and sta
  run.sh                                             |    29 +-
  180 files changed, 61113 insertions(+), 17 deletions(-)
 
-e90f795 2026-05-30 17:34:58 +0900 feat: implement breakout gameplay progression and juice
+commit e90f795987269480bcaa067fbcfcf56ba7dae4da
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 17:34:58 +0900
+
+    feat: implement breakout gameplay progression and juice
+
  project/src/03_game/breakout.lua | 552 +++++++++++++++++++++++++++++++++++++++
  project/src/03_game/levels.lua   |  58 ++++
  project/src/04_ui/hud.lua        |  42 +++
@@ -2312,7 +3290,12 @@ e90f795 2026-05-30 17:34:58 +0900 feat: implement breakout gameplay progression 
  project/src/main.lua             |  56 ++--
  5 files changed, 676 insertions(+), 34 deletions(-)
 
-5467104 2026-05-30 15:08:33 +0900 Add multilingual AI usage guides
+commit 546710444b876fba79f8c29386e0461b0c0974f7
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-30 15:08:33 +0900
+
+    Add multilingual AI usage guides
+
  .antigravity/rules/lua-expert.md                   |  14 ++
  .antigravity/rules/lua-love2d.md                   |   6 +-
  .antigravity/skills/love2d-architect/SKILL.md      |  12 +-
@@ -2347,19 +3330,34 @@ e90f795 2026-05-30 17:34:58 +0900 feat: implement breakout gameplay progression 
  run.sh                                             |  13 ++
  32 files changed, 611 insertions(+), 65 deletions(-)
 
-fa45e42 2026-05-23 17:10:03 +0900 added camera & worldAxis
+commit fa45e42a8982ef0f16652bc5d37b21d4212d3cd5
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 17:10:03 +0900
+
+    added camera & worldAxis
+
  project/src/camera.lua    | 114 ++++++++++++++++++++++++++++++++++++++++++++++
  project/src/main.lua      |  47 ++++++++++++++++++-
  project/src/worldAxis.lua |  79 ++++++++++++++++++++++++++++++++
  3 files changed, 238 insertions(+), 2 deletions(-)
 
-1e083bc 2026-05-23 15:54:59 +0900 f5 실행 환경
+commit 1e083bc509663c1ba1e3233c7662c9f078558e1c
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 15:54:59 +0900
+
+    f5 실행 환경
+
  .vscode/launch.json          | 10 ++++++----
  .vscode/tasks.json           | 25 +++++++++++++++++++++++--
  docs/ai/antigravity-setup.md |  4 +++-
  3 files changed, 32 insertions(+), 7 deletions(-)
 
-04c1c6a 2026-05-23 15:50:07 +0900 antigravity 개발환경
+commit 04c1c6afd42527adc3d7b5f5fdb28baea3136525
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 15:50:07 +0900
+
+    antigravity 개발환경
+
  .antigravity/rules/lua-love2d.md                   | 27 +++++++
  .antigravity/skills/love2d-architect/SKILL.md      | 29 ++++++++
  .../skills/love2d-feature-scaffold/SKILL.md        | 23 ++++++
@@ -2368,21 +3366,51 @@ fa45e42 2026-05-23 17:10:03 +0900 added camera & worldAxis
  docs/ai/antigravity-setup.md                       | 82 ++++++++++++++++++++++
  6 files changed, 224 insertions(+)
 
-5cec518 2026-05-23 14:06:24 +0900 love2d-architect
+commit 5cec5188ca8b3260530b3c6d252ab1649dfa09d4
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 14:06:24 +0900
+
+    love2d-architect
+    
+    love2d-architect 추가
+
  .windsurf/skills/love2d-architect/SKILL.md | 32 ++++++++++++++++++++++++++++++
  1 file changed, 32 insertions(+)
 
-8795d99 2026-05-23 10:51:10 +0900 Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
-9d464ee 2026-05-23 10:50:30 +0900 Add Lua built-in/library index with priority and examples
+commit 8795d9954a51bdedac67c92b6b4b44e415d180d9
+Merge: 7ae074d 9d464ee
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 10:51:10 +0900
+
+    Merge branch 'main' of https://github.com/MunGyeongsam/WithAi
+
+commit 9d464eee55e0d0139be356d9ecc21106fe5b931c
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-23 10:50:30 +0900
+
+    Add Lua built-in/library index with priority and examples
+
  lua_tuto/README.md            |   1 +
  lua_tuto/lua_builtin_index.md | 406 ++++++++++++++++++++++++++++++++++++++++++
  2 files changed, 407 insertions(+)
 
-7ae074d 2026-05-23 10:05:16 +0900 code runner 설정
+commit 7ae074d6e937da7ea7d7e27384844a1496f52492
+Author: kday <mksday@gmail.com>
+Date:   2026-05-23 10:05:16 +0900
+
+    code runner 설정
+    
+    code runner 설정
+
  .vscode/settings.json | 8 +++++++-
  1 file changed, 7 insertions(+), 1 deletion(-)
 
-98a50b0 2026-05-23 09:09:38 +0900 Add model answers across Lua tutorial chapters 01-22
+commit 98a50b02cbd8db0fc0d42c26236bcf5c5f7cca5c
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-23 09:09:38 +0900
+
+    Add model answers across Lua tutorial chapters 01-22
+
  lua_tuto/01_intro.md                | 34 ++++++++++++++++++++
  lua_tuto/02_types_and_variables.md  | 35 +++++++++++++++++++++
  lua_tuto/03_control_flow.md         | 33 ++++++++++++++++++++
@@ -2407,7 +3435,14 @@ fa45e42 2026-05-23 17:10:03 +0900 added camera & worldAxis
  lua_tuto/22_c_api_overview.md       | 26 ++++++++++++++++
  22 files changed, 681 insertions(+), 8 deletions(-)
 
-b194c18 2026-05-16 16:33:22 +0900 개발환경 구축
+commit b194c188abc67a947ad3debb5c5dbde08b28a92a
+Author: kday <mksday@gmail.com>
+Date:   2026-05-16 16:33:22 +0900
+
+    개발환경 구축
+    
+    개발환경 구축
+
  .windsurfrules.md            |   11 +
  love-11.5-win64/OpenAL32.dll |  Bin 0 -> 898560 bytes
  love-11.5-win64/SDL2.dll     |  Bin 0 -> 1634816 bytes
@@ -2429,7 +3464,12 @@ b194c18 2026-05-16 16:33:22 +0900 개발환경 구축
  tst.lua                      |   36 +-
  19 files changed, 3021 insertions(+), 17 deletions(-)
 
-66ebdda 2026-05-16 16:21:48 +0900 setup Windsurf/Lua/Love2D workspace and localize docs to Korean
+commit 66ebddaa5bf59e9f461b0ac614117f0e58672a12
+Author: MunGyeongsam <mksday@gmail.com>
+Date:   2026-05-16 16:21:48 +0900
+
+    setup Windsurf/Lua/Love2D workspace and localize docs to Korean
+
  .codeiumignore                                    |  7 ++
  .vscode/launch.json                               | 14 ++++
  .vscode/settings.json                             | 17 +++++
@@ -2442,19 +3482,38 @@ b194c18 2026-05-16 16:33:22 +0900 개발환경 구축
  docs/ai/windsurf-copilot-setup.md                 | 83 +++++++++++++++++++++++
  10 files changed, 219 insertions(+)
 
-bfbdc1c 2026-05-16 14:15:09 +0900 updated tuto
+commit bfbdc1cecba6d6b672a610c4911bf6b71516aad7
+Author: kday <mksday@gmail.com>
+Date:   2026-05-16 14:15:09 +0900
+
+    updated tuto
+
  lua_tuto/03_control_flow.md    | 102 ++++++++++++++++++++++++++++++++++++++++
  lua_tuto/04_strings.md         | 104 ++++++++++++++++++++++++++++++++++++++---
  lua_tuto/07_tables_advanced.md |  97 ++++++++++++++++++++++++++++++++++++++
  tst.lua                        |  21 ++++++++-
  4 files changed, 316 insertions(+), 8 deletions(-)
 
-22e9936 2026-05-16 12:01:08 +0900 added kutil
+commit 22e9936f8aecbe74ce8757a3192966c9bceefdd7
+Author: kday <mksday@gmail.com>
+Date:   2026-05-16 12:01:08 +0900
+
+    added kutil
+    
+    kutil
+
  kutil.lua | 337 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
  tst.lua   |   4 +
  2 files changed, 341 insertions(+)
 
-ef9beae 2026-05-16 10:33:33 +0900 added tuto
+commit ef9beae9e42e9b64b9eee73d000860422bab1c55
+Author: kday <mksday@gmail.com>
+Date:   2026-05-16 10:33:33 +0900
+
+    added tuto
+    
+    added docs
+
  lua_tuto/01_intro.md                | 174 +++++++++
  lua_tuto/02_types_and_variables.md  | 251 ++++++++++++
  lua_tuto/03_control_flow.md         | 300 +++++++++++++++
@@ -2490,7 +3549,14 @@ ef9beae 2026-05-16 10:33:33 +0900 added tuto
  lua_tuto/exercises/ex08.lua         |  74 ++++
  33 files changed, 8141 insertions(+)
 
-366ac4d 2026-05-16 10:30:01 +0900 Revert "lua tutorial"
+commit 366ac4d19f486ab7c617eeb2021fd293b9391774
+Author: 양성훈 <joey020830@gmail.com>
+Date:   2026-05-16 10:30:01 +0900
+
+    Revert "lua tutorial"
+    
+    This reverts commit 630b202f531e6eec2382f596ce55568b85d55c30.
+
  lua_tuto/01_intro.md                | 174 ---------
  lua_tuto/02_types_and_variables.md  | 251 ------------
  lua_tuto/03_control_flow.md         | 300 ---------------
@@ -2527,7 +3593,14 @@ ef9beae 2026-05-16 10:33:33 +0900 added tuto
  tst.lua                             |   6 -
  34 files changed, 8147 deletions(-)
 
-630b202 2026-05-16 10:29:00 +0900 lua tutorial
+commit 630b202f531e6eec2382f596ce55568b85d55c30
+Author: 양성훈 <joey020830@gmail.com>
+Date:   2026-05-16 10:29:00 +0900
+
+    lua tutorial
+    
+    added docs
+
  lua_tuto/01_intro.md                | 174 +++++++++
  lua_tuto/02_types_and_variables.md  | 251 ++++++++++++
  lua_tuto/03_control_flow.md         | 300 +++++++++++++++
